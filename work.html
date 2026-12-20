@@ -1,114 +1,236 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Work · Housing Hues</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="site.css">
-<style>
-.msg{color:var(--dim);margin:0}
-.card .shot{width:100%;height:auto;border-radius:4px;margin-bottom:10px;display:block}
-.card a.go{display:inline-block;margin-top:8px;color:var(--gold)}
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Selected Work | Housing Hues</title>
+  <meta name="description" content="Selected digital builds, creative work and live experiences from Housing Hues.">
+  <link rel="canonical" href="https://www.housinghues.co.za/work.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Selected Work | Housing Hues">
+  <meta property="og:description" content="Selected digital builds, creative work and live experiences from Housing Hues.">
+  <meta property="og:image" content="https://www.housinghues.co.za/img/summer-blow-poster.webp">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="work.css">
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="work-page">
+  <header class="top">
+    <a href="index.html">← Housing Hues</a>
+    <p class="sub">Selected work / digital · creative · live</p>
+    <h1>Work</h1>
+    <p class="intro-line">A closer look at the projects, people and experiences we’re building with.</p>
+  </header>
 
-.paths{display:flex;gap:8px;width:100%;max-width:760px}
-.paths button{flex:1;font:inherit;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:12px;min-height:48px;cursor:pointer}
-.paths button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
-form{display:grid;gap:12px;margin-top:12px}
-label{display:grid;gap:6px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
-input,textarea{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;color:var(--fg);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:4px;padding:12px;width:100%;min-height:46px}
-textarea{min-height:96px;resize:vertical}
-input:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
-.send{font:inherit;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:#000;background:var(--gold);border:0;border-radius:4px;padding:14px;min-height:48px;cursor:pointer}
-.send:disabled{opacity:.5;cursor:default}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.ok,.err{margin:12px 0 0}.card p.ok{color:#b6ff3d}.card p.err{color:#ff8a7a}
-.sg{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.sg label{display:block;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}.sg .r{display:flex;gap:8px;margin-top:8px}.sg input{flex:1;min-width:0;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:4px;padding:9px 10px}.sg button{font:inherit;color:#000;background:var(--gold);border:0;border-radius:4px;padding:9px 14px;cursor:pointer}.sg small{display:block;margin-top:6px;color:var(--dim)}.sg .hp{position:absolute;left:-9999px}
-.cs{display:flex;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:.8rem;color:var(--dim)}.cs input{margin-top:3px;flex:none;width:auto}.cs a{color:var(--gold)}
-</style>
-<script defer src="/_vercel/insights/script.js"></script></head><body>
-<div class="top"><a href="index.html">← Housing Hues</a><h1>Work</h1><p class="sub">// What we're busy with</p></div>
-<main id="list" aria-live="polite"><p class="msg">Loading…</p></main>
-<section id="join" style="margin-top:28px;width:100%"><h2 style="font-family:inherit;margin:0 0 4px">Get in on it</h2><p class="msg" style="margin:0 0 12px">Seen what we're building? Creators and backers, sign up here.</p>
-<div class="paths" id="paths" role="group" aria-label="Pick a path">
-  <button type="button" data-p="creator" aria-pressed="true">Creator</button>
-  <button type="button" data-p="backer" aria-pressed="false">Backer</button>
-</div>
-<article class="card">
-  <h2 id="ttl">Creators</h2>
-  <p id="sub" style="color:var(--fg)">Show us what you make.</p>
-  <form id="f" novalidate>
-    <label>Name<input name="name" maxlength="80" autocomplete="name" required></label>
-    <label>Phone, WhatsApp or email<input name="contact" maxlength="120" autocomplete="off" required></label>
-    <label><span id="fl">Your craft</span><input name="focus" maxlength="120"></label>
-    <label><span id="ll">Link to your work (optional)</span><input name="link" type="url" inputmode="url" maxlength="300" placeholder="https://"></label>
-    <label>Message (optional)<textarea name="message" maxlength="600"></textarea></label>
-    <label class="cs"><input type="checkbox" name="consent" value="1"><span>I agree Housing Hues can use these details to reply to me. <a href="privacy.html" target="_blank">Privacy</a></span></label>
-    <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-    <button class="send" id="send" type="submit">Send</button>
-    <p class="ok" id="ok" hidden>Received. We'll be in touch.</p>
-    <p class="err" id="er" hidden>Couldn’t send that. Check your details and try again.</p>
-  </form>
-</article></section>
-<script>
-(function(){
-var URL_='https://hxcskyrsgvojixtjtjlx.supabase.co/rest/v1/work?select=*&published=eq.true&order=sort_order.asc';
-var KEY='sb_publishable_uy9UK3ULBgv5Ebhx29_YLw_nQh7PuH3';
-var list=document.getElementById('list');
-function safe(u){return typeof u==='string'&&(/^https?:\/\//i.test(u)||/^img\/[\w.\-]+$/.test(u))?u:null}
-function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
-function suggest(a){
-  var w=el('div','sg'),done=false;try{done=localStorage.getItem('hh_artist')==='1'}catch(e){}
-  w.appendChild(el('label',0,'Who should we book next?'));
-  if(done){w.appendChild(el('small',0,'Got your suggestion. Thanks.'));a.appendChild(w);return}
-  var f=el('form','r'),i=el('input');i.maxLength=80;i.placeholder='Artist name';i.setAttribute('aria-label','Artist name');i.required=true;
-  var h=el('input','hp');h.tabIndex=-1;h.autocomplete='off';h.setAttribute('aria-hidden','true');
-  var b=el('button',0,'Send');b.type='submit';f.appendChild(i);f.appendChild(h);f.appendChild(b);w.appendChild(f);
-  var n=el('small',0,'We read every one. No promises.');w.appendChild(n);
-  f.addEventListener('submit',function(e){e.preventDefault();var v=i.value.trim();if(v.length<2||h.value)return;b.disabled=true;
-    fetch('https://hxcskyrsgvojixtjtjlx.supabase.co/rest/v1/artist_requests',{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({artist:v})})
-    .then(function(r){if(!r.ok)throw 0;try{localStorage.setItem('hh_artist','1')}catch(e){}f.remove();n.textContent='Got it. Thanks.'})
-    .catch(function(){b.disabled=false;n.textContent='Didn’t go through. Try again.'})});
-  a.appendChild(w)}
-function render(items){
-  list.textContent='';
-  if(!items.length){list.appendChild(el('p','msg','Nothing here yet.'));return}
-  items.forEach(function(i){
-    var a=el('article','card'),img=safe(i.image_url);
-    if(img){var im=el('img','shot');im.src=img;im.alt=i.title;im.loading='lazy';a.appendChild(im)}
-    a.appendChild(el('h2',0,i.title));
-    if(i.label)a.appendChild(el('span','role',i.label));
-    if(i.description)a.appendChild(el('p',0,i.description));
-    var ls=Array.isArray(i.links)?i.links:[];
-    if(ls.length){var w=el('div','links');ls.forEach(function(l){var u=safe(l.url);if(u&&/^https?:/i.test(u)){var g=el('a',0,(l.label||'Link')+' ↗');g.href=u;g.target='_blank';g.rel='noopener';w.appendChild(g)}});a.appendChild(w)}
-    if(/^Klerksdorp Summer Blow/.test(i.title)){var m=el('div','links'),g=el('a',0,'Full details and poster →');g.href='summerblow.html';m.appendChild(g);a.appendChild(m)}
-    list.appendChild(a)});
-}
-fetch(URL_,{headers:{apikey:KEY,Authorization:'Bearer '+KEY}}).then(function(r){if(!r.ok)throw 0;return r.json()})
-.then(render)
-.catch(function(){list.textContent='';list.appendChild(el('p','msg','Couldn’t load the work right now. Please try again shortly.'))});
-})();
-</script>
-<script>
-(function(){
-var API='https://hxcskyrsgvojixtjtjlx.supabase.co/rest/v1/contributions',K='sb_publishable_uy9UK3ULBgv5Ebhx29_YLw_nQh7PuH3';
-var path='creator',f=document.getElementById('f'),btn=document.getElementById('send'),ok=document.getElementById('ok'),er=document.getElementById('er');
-var T={creator:['Creators','Show us what you make.','Your craft','Link to your work (optional)'],backer:['Backers','Tell us what you want to be part of.','What interests you','Link, e.g. your company or profile (optional)']};
-document.getElementById('paths').addEventListener('click',function(e){
-  var b=e.target.closest('button');if(!b)return;path=b.dataset.p;
-  [].forEach.call(this.children,function(x){x.setAttribute('aria-pressed',x===b)});
-  var t=T[path];document.getElementById('ttl').textContent=t[0];document.getElementById('sub').textContent=t[1];document.getElementById('fl').textContent=t[2];document.getElementById('ll').textContent=t[3];ok.hidden=er.hidden=true;
-});
-f.addEventListener('submit',function(e){
-  e.preventDefault();ok.hidden=er.hidden=true;
-  var d=new FormData(f);if(d.get('website'))return;
-  if(!d.get('consent')){er.textContent='Tick the box to continue.';er.hidden=false;return}
-  er.textContent='Couldn’t send that. Check your details and try again.';
-  var name=(d.get('name')||'').trim(),contact=(d.get('contact')||'').trim(),link=(d.get('link')||'').trim();
-  if(!name||contact.length<3||(link&&!/^https?:\/\//i.test(link))){er.hidden=false;return}
-  btn.disabled=true;
-  fetch(API,{method:'POST',headers:{apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json',Prefer:'return=minimal'},
-    body:JSON.stringify({path:path,name:name,contact:contact,focus:(d.get('focus')||'').trim()||null,link:link||null,message:(d.get('message')||'').trim()||null})})
-  .then(function(r){if(!r.ok)throw 0;f.reset();ok.hidden=false})
-  .catch(function(){er.hidden=false}).then(function(){btn.disabled=false});
-});
-})();
-</script>
-</body></html>
+  <main class="portfolio-main" aria-label="Housing Hues selected work">
+    <div class="portfolio-heading">
+      <div>
+        <span class="eyebrow">Project archive</span>
+        <h2>Made with intent.</h2>
+      </div>
+      <p id="project-count" class="project-count" role="status">Loading published projects…</p>
+    </div>
+
+    <nav class="filters" id="filters" role="group" aria-label="Filter projects by type">
+      <button type="button" data-filter="all" aria-pressed="true">All work <span data-count="all">—</span></button>
+      <button type="button" data-filter="events" aria-pressed="false">Events <span data-count="events">—</span></button>
+      <button type="button" data-filter="websites" aria-pressed="false">Websites <span data-count="websites">—</span></button>
+      <button type="button" data-filter="creative" aria-pressed="false">Creative <span data-count="creative">—</span></button>
+    </nav>
+    <p id="filter-status" class="filter-status" aria-live="polite"></p>
+
+    <div id="list" class="project-grid" aria-live="polite" aria-busy="true">
+      <p class="load-message">Loading work…</p>
+    </div>
+  </main>
+
+  <section id="join" class="join-section" aria-labelledby="join-title">
+    <div class="join-copy">
+      <span class="eyebrow">Open call / two ways in</span>
+      <h2 id="join-title">Get in on it.</h2>
+      <p>Housing Hues brings creative people, ideas and support into the same room. Choose your path and tell us what you have in mind.</p>
+      <p class="join-note">No pitch deck needed. A clear note and a way to reach you is enough to start.</p>
+    </div>
+    <div class="join-panel">
+      <div class="paths" id="paths" role="group" aria-label="Choose how to get involved">
+        <button type="button" data-p="creator" aria-pressed="true">Creator</button>
+        <button type="button" data-p="backer" aria-pressed="false">Backer</button>
+      </div>
+      <form id="f" novalidate>
+        <div class="form-heading">
+          <span id="form-kicker" class="eyebrow">For creators</span>
+          <h3 id="ttl">Creators</h3>
+          <p id="sub">Show us what you make.</p>
+        </div>
+        <label>Name<input name="name" maxlength="80" autocomplete="name" required></label>
+        <label>Phone, WhatsApp or email<input name="contact" maxlength="120" autocomplete="off" required></label>
+        <label><span id="fl">Your craft</span><input name="focus" maxlength="120"></label>
+        <label><span id="ll">Link to your work (optional)</span><input name="link" type="url" inputmode="url" maxlength="300" placeholder="https://"></label>
+        <label>Message (optional)<textarea name="message" maxlength="600"></textarea></label>
+        <label class="consent"><input type="checkbox" name="consent" value="1"><span>I agree Housing Hues can use these details to reply to me. <a href="privacy.html" target="_blank" rel="noopener">Privacy</a></span></label>
+        <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+        <button class="send" id="send" type="submit">Send</button>
+        <p class="form-message success" id="ok" role="status" hidden>Received. We’ll be in touch.</p>
+        <p class="form-message error" id="er" role="alert" hidden>Couldn’t send that. Check your details and try again.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="work-footer">
+    <span>Your vision, our architecture.</span>
+    <a href="privacy.html">Privacy</a>
+  </footer>
+
+  <script>
+  (function(){
+    var URL_='https://hxcskyrsgvojixtjtjlx.supabase.co/rest/v1/work?select=*&published=eq.true&order=sort_order.asc&limit=50';
+    var KEY='sb_publishable_uy9UK3ULBgv5Ebhx29_YLw_nQh7PuH3';
+    var list=document.getElementById('list');
+    var count=document.getElementById('project-count');
+    var filterStatus=document.getElementById('filter-status');
+    var activeFilter='all';
+    var localPreview={'018 Productions':'img/018-productions-logo.webp'};
+    var copy={
+      'Easy Chanaa':'Website build for the Easy Chanaa clothing brand.',
+      'Skapie Snaps':'A versatile, arts-led creative content practice.',
+      'Avoida Apparel':'Website build for Avoida Apparel.',
+      'Weshop':'Website build for Weshop.',
+      '018 Productions':'A live website for a creative production company based in Klerksdorp.'
+    };
+    function el(tag,cls,text){var n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined&&text!==null)n.textContent=text;return n}
+    function safeURL(url){return typeof url==='string'&&(/^https?:\/\//i.test(url)||/^img\/[\w.\-]+$/.test(url))?url:null}
+    function category(item){
+      var text=((item.label||'')+' '+(item.title||'')).toLowerCase();
+      if(text.indexOf('event')!==-1||text.indexOf('summer blow')!==-1)return 'events';
+      if(text.indexOf('creative')!==-1||text.indexOf('content')!==-1||text.indexOf('skapie')!==-1)return 'creative';
+      return 'websites';
+    }
+    function categoryName(value){return value==='events'?'Event':value==='creative'?'Creative':'Website'}
+    function statusText(item){
+      var label=item.label||'';
+      if(/held/i.test(label))return 'Held · 19 Dec 2026';
+      if(/in progress/i.test(label))return 'In progress';
+      if(/live/i.test(label))return 'Live';
+      return label||categoryName(category(item));
+    }
+    function addExternalLink(parent,url,label){
+      var safe=safeURL(url);if(!safe||!/^https?:/i.test(safe))return;
+      var a=el('a','project-link',label+' ↗');a.href=safe;a.target='_blank';a.rel='noopener noreferrer';parent.appendChild(a);
+    }
+    function makeVisual(item){
+      var src=safeURL(item.image_url)||localPreview[item.title];
+      var box=el('div','project-visual');
+      if(src){
+        box.classList.add('project-visual--image');
+        var img=el('img','');img.src=src;img.alt=item.title==='018 Productions'?'018 Productions logo':'Project artwork for '+item.title;img.loading='lazy';img.decoding='async';box.appendChild(img);
+        if(item.title==='018 Productions')box.appendChild(el('span','visual-caption','Live website'));
+      }else{
+        box.classList.add('project-visual--type');
+        var words=(item.title||'').trim().split(/\s+/),initials=words.map(function(word){return word.charAt(0)}).join('').slice(0,2).toUpperCase();
+        box.appendChild(el('span','visual-kicker',categoryName(category(item))+' / '+statusText(item)));
+        box.appendChild(el('strong','visual-mark',initials));
+        box.appendChild(el('span','visual-caption',/in progress/i.test(item.label||'')?'No public preview yet':'Open the linked profile for current work'));
+      }
+      return box;
+    }
+    function makeCard(item){
+      var kind=category(item),card=el('article','project-card');
+      card.dataset.category=kind;
+      card.appendChild(makeVisual(item));
+      var meta=el('div','project-meta');
+      meta.appendChild(el('span','status-pill '+(/live/i.test(item.label||'')?'is-live':/held/i.test(item.label||'')?'is-held':/in progress/i.test(item.label||'')?'is-progress':'is-creative'),statusText(item)));
+      meta.appendChild(el('span','category-label',categoryName(kind)));
+      card.appendChild(meta);
+      card.appendChild(el('h3','',item.title||'Untitled project'));
+      card.appendChild(el('p','project-description',copy[item.title]||item.description||''));
+      var footer=el('div','project-card-footer');
+      var links=Array.isArray(item.links)?item.links:[];
+      if(item.title==='018 Productions')addExternalLink(footer,'https://018-productions.vercel.app/','Open live site');
+      else if(links.length){links.forEach(function(link){addExternalLink(footer,link.url,link.label||'View project')})}
+      if(footer.children.length)card.appendChild(footer);
+      return card;
+    }
+    function makeFact(label,value){
+      var cell=el('div','case-fact');cell.appendChild(el('span','fact-label',label));cell.appendChild(el('strong','',value));return cell;
+    }
+    function makeFeatured(item){
+      var card=el('article','project-feature');card.dataset.category='events';
+      var art=el('div','feature-art');
+      var img=el('img','');img.src='img/summer-blow-poster.webp';img.alt='Klerksdorp Summer Blow event poster, held 19 December 2026';img.width=720;img.height=510;img.loading='lazy';img.decoding='async';art.appendChild(img);
+      art.appendChild(el('span','feature-ribbon','Event archive / held'));
+      var body=el('div','feature-body');
+      body.appendChild(el('span','eyebrow','Featured project / event case study'));
+      body.appendChild(el('h2','',item.title||'Klerksdorp Summer Blow'));
+      body.appendChild(el('p','feature-intro','A live event at New Axis at Thys Joint, Klerksdorp, held on 19 December 2026.'));
+      var facts=el('div','case-facts');
+      facts.appendChild(makeFact('Date & venue','19 Dec 2026 · New Axis at Thys Joint'));
+      facts.appendChild(makeFact('Artists','Bafana ba Mopresso · Melo x Turner (duo) · Beekay DJ'));
+      facts.appendChild(makeFact('MC','Boyofcheese'));
+      body.appendChild(facts);
+      var partners=el('div','partner-block');partners.appendChild(el('span','fact-label','In collaboration with'));
+      var links=Array.isArray(item.links)?item.links:[];
+      var partnerRow=el('div','partner-links');
+      links.forEach(function(link){addExternalLink(partnerRow,link.url,link.label||'Partner')});
+      if(partnerRow.children.length)partners.appendChild(partnerRow);
+      body.appendChild(partners);
+      var action=el('a','feature-action','Read the event recap →');action.href='summerblow.html';body.appendChild(action);
+      card.appendChild(art);card.appendChild(body);return card;
+    }
+    function updateFilters(items){
+      var totals={all:items.length,events:0,websites:0,creative:0};
+      items.forEach(function(item){totals[category(item)]++});
+      Object.keys(totals).forEach(function(key){var node=document.querySelector('[data-count="'+key+'"]');if(node)node.textContent=totals[key]});
+    }
+    function applyFilter(filter){
+      activeFilter=filter;
+      var visible=0,all=list.querySelectorAll('[data-category]');
+      all.forEach(function(card){var show=filter==='all'||card.dataset.category===filter;card.hidden=!show;if(show)visible++});
+      document.querySelectorAll('#filters [data-filter]').forEach(function(button){button.setAttribute('aria-pressed',String(button.dataset.filter===filter))});
+      var labels={all:'projects',events:visible===1?'event':'events',websites:visible===1?'website':'websites',creative:visible===1?'creative project':'creative projects'};
+      filterStatus.textContent='Showing '+visible+' '+labels[filter];
+    }
+    function render(items){
+      list.textContent='';list.setAttribute('aria-busy','false');
+      if(!Array.isArray(items)||!items.length){list.appendChild(el('p','load-message','No published projects are available yet.'));count.textContent='No published projects';return}
+      count.textContent=items.length+' published projects';
+      var featured=items.find(function(item){return /^Klerksdorp Summer Blow/i.test(item.title||'')});
+      if(featured)list.appendChild(makeFeatured(featured));
+      items.filter(function(item){return item!==featured}).forEach(function(item){list.appendChild(makeCard(item))});
+      updateFilters(items);applyFilter(activeFilter);
+    }
+    document.getElementById('filters').addEventListener('click',function(event){var button=event.target.closest('[data-filter]');if(button)applyFilter(button.dataset.filter)});
+    fetch(URL_,{headers:{apikey:KEY,Authorization:'Bearer '+KEY}}).then(function(response){if(!response.ok)throw new Error('Portfolio request failed');return response.json()}).then(render).catch(function(){list.textContent='';list.setAttribute('aria-busy','false');list.appendChild(el('p','load-message','Couldn’t load the work right now. Please try again shortly.'));count.textContent='Portfolio temporarily unavailable'});
+  })();
+  </script>
+  <script>
+  (function(){
+    var API='https://hxcskyrsgvojixtjtjlx.supabase.co/rest/v1/contributions';
+    var KEY='sb_publishable_uy9UK3ULBgv5Ebhx29_YLw_nQh7PuH3';
+    var path='creator',form=document.getElementById('f'),button=document.getElementById('send'),ok=document.getElementById('ok'),error=document.getElementById('er');
+    var text={
+      creator:{title:'Creators',kicker:'For creators',sub:'Show us what you make.',focus:'Your craft',link:'Link to your work (optional)'},
+      backer:{title:'Backers',kicker:'For backers',sub:'Tell us what you want to be part of.',focus:'What interests you',link:'Link, e.g. your company or profile (optional)'}
+    };
+    document.getElementById('paths').addEventListener('click',function(event){
+      var choice=event.target.closest('button[data-p]');if(!choice)return;path=choice.dataset.p;
+      Array.prototype.forEach.call(this.children,function(item){item.setAttribute('aria-pressed',String(item===choice))});
+      var view=text[path];document.getElementById('ttl').textContent=view.title;document.getElementById('form-kicker').textContent=view.kicker;document.getElementById('sub').textContent=view.sub;document.getElementById('fl').textContent=view.focus;document.getElementById('ll').textContent=view.link;ok.hidden=error.hidden=true;
+    });
+    form.addEventListener('submit',function(event){
+      event.preventDefault();ok.hidden=error.hidden=true;
+      var data=new FormData(form);if(data.get('website'))return;
+      if(!data.get('consent')){error.textContent='Tick the box to continue.';error.hidden=false;return}
+      error.textContent='Couldn’t send that. Check your details and try again.';
+      var name=(data.get('name')||'').trim(),contact=(data.get('contact')||'').trim(),link=(data.get('link')||'').trim();
+      if(!name||contact.length<3||(link&&!/^https?:\/\//i.test(link))){error.hidden=false;return}
+      button.disabled=true;
+      fetch(API,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({path:path,name:name,contact:contact,focus:(data.get('focus')||'').trim()||null,link:link||null,message:(data.get('message')||'').trim()||null})})
+      .then(function(response){if(!response.ok)throw new Error('Submission failed');form.reset();ok.hidden=false})
+      .catch(function(){error.hidden=false})
+      .then(function(){button.disabled=false});
+    });
+  })();
+  </script>
+</body>
+</html>
