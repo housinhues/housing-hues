@@ -1,0 +1,7 @@
+/* Black/white-first homepage typography */
+:root{--fg:#fff;--dim:#d0d0d0}
+body{color:#000}
+.wordmark-text{fill:#000;stroke:#fff;filter:drop-shadow(2px 0 #fff) drop-shadow(-2px 0 #000)}
+.sub,footer{color:#000;text-shadow:none}
+.term-bar,.term-bar .cnt,.ln summary,.ln .s,.ln .nm,.ln.pending .nm,.dr,.dr a,.info,.info .cta,.note,.contact-label,.contact-label .online,.more a:not(.hot),.hh-cta .collab{color:#fff}
+.ln details[open] summary{color:#fff}
