@@ -187,6 +187,10 @@
       html { scroll-behavior: auto; }
       .cube-layer { transition: none; }
     }
+    .site-foot { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 24px; padding: 28px; border-top: 1px solid var(--line); font-size: 14px; }
+    .site-foot a { text-decoration: none; }
+    .site-foot a:hover { color: var(--gold); }
+    .foot-phone { display: inline-grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--ink); border-radius: 50%; }
   </style>
 </head>
 <body>
@@ -258,5 +262,11 @@
       <img class="story-image" src="index-home-gallery.jpeg" alt="Marble Muse installation in a contemporary gallery" loading="lazy" />
     </section>
   </main>
+  <footer class="site-foot">
+    <a href="mailto:info@housinghues.co.za">info@housinghues.co.za</a>
+    <a class="foot-phone" href="tel:+27604561732" aria-label="Call Housing Hues" title="Call us">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    </a>
+  </footer>
 </body>
 </html>
