@@ -140,9 +140,20 @@
     .copy { max-width: 560px; margin: auto 0; transform: translateY(-3%); }
     h1 { margin: 0; font-size: clamp(3.2rem, 5.2vw, 5.9rem); font-weight: 700; line-height: .92; letter-spacing: -.065em; }
     .tagline { margin: 21px 0 58px; font-size: clamp(10px, .95vw, 15px); letter-spacing: .28em; line-height: 1.25; text-transform: uppercase; }
-    .services { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; font-size: clamp(17px, 1.45vw, 25px); line-height: 1.04; }
-    .services li { transition: transform 180ms ease, color 180ms ease; }
-    .services li:hover { color: var(--gold); transform: translateX(5px); }
+    .services { display: grid; gap: 8px; margin: 0; padding: 0; font-size: clamp(16px, 1.25vw, 21px); line-height: 1.1; }
+    .service-card { border-bottom: 1px solid var(--line); }
+    .service-card summary { display: flex; align-items: center; gap: 12px; padding: 10px 0; cursor: pointer; list-style: none; }
+    .service-card summary::-webkit-details-marker { display: none; }
+    .service-card summary::after { margin-left: auto; color: var(--gold); content: '+'; font-size: 1.3em; }
+    .service-card[open] summary::after { content: '−'; }
+    .service-card summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    .service-number { display: inline-grid; width: 30px; height: 30px; flex: 0 0 30px; place-items: center; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold); font-size: 11px; }
+    .service-card[open] .service-number { color: var(--ink); background: var(--gold); }
+    .service-info { margin: 0 0 13px 42px; padding: 13px 15px; border-left: 2px solid var(--gold); color: #4e4c48; font-size: 13px; line-height: 1.5; }
+    .service-info p { margin: 0 0 9px; }
+    .service-info p:last-of-type { margin-bottom: 12px; }
+    .service-info a { margin-right: 14px; color: var(--ink); font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+    .service-info a:hover { color: var(--gold); }
     .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 55px; }
     .button { min-width: 174px; min-height: 58px; display: inline-flex; align-items: center; justify-content: center; padding: 0 24px; border: 1px solid var(--ink); border-radius: 999px; font-size: 13px; text-decoration: none; }
     .button.gold { background: var(--gold); border-color: var(--gold); }
@@ -166,7 +177,8 @@
       .content { min-height: 650px; padding: 25px 28px 42px; }
       .nav { gap: 20px; }
       .copy { margin: 96px 0 0; transform: none; }
-      .tagline { margin-bottom: 40px; }
+      .tagline { margin-bottom: 32px; }
+      .service-info { margin-left: 34px; }
       .image-story { grid-template-columns: 1fr; }
       .story-copy { min-height: 360px; }
     }
@@ -199,15 +211,36 @@
         <div class="copy">
           <h1>Housing Hues</h1>
           <p class="tagline">Creative &amp; operational agency</p>
-          <ul class="services">
-            <li>Digital</li>
-            <li>Social media</li>
-            <li>Talent</li>
-            <li>Photography</li>
-            <li>Events</li>
-            <li>Branding</li>
-            <li>Collaborations</li>
-          </ul>
+          <div class="services" aria-label="Housing Hues service areas">
+            <details class="service-card">
+              <summary><span class="service-number">01</span><span>Digital</span></summary>
+              <div class="service-info"><p>Your business, built to run online. Websites, funnels, digital marketing playbooks, custom tools and software built around how you actually work.</p><p><a href="https://www.instagram.com/huesinit/" target="_blank" rel="noopener">@huesinit ↗</a><a href="https://www.facebook.com/huesforit" target="_blank" rel="noopener">Hues In IT ↗</a><a href="request.html?service=Digital">Request this →</a></p></div>
+            </details>
+            <details class="service-card">
+              <summary><span class="service-number">02</span><span>Social media</span></summary>
+              <div class="service-info"><p>Pages that look like the brand and work like a business. Content and page management for brands and creators, keeping the feed, look and message in step.</p><p><a href="https://www.instagram.com/easychanaa/" target="_blank" rel="noopener">Easy Chanaa ↗</a><a href="https://www.instagram.com/housinghues/" target="_blank" rel="noopener">Housing Hues ↗</a><a href="request.html?service=Social%20media">Request this →</a></p></div>
+            </details>
+            <details class="service-card">
+              <summary><span class="service-number">03</span><span>Talent</span></summary>
+              <div class="service-info"><p>Book the people we manage, through one team. Models and artists for shoots, shows and campaigns, with availability and fees handled through one contact.</p><p><a href="talent.html">Meet the talent →</a><a href="request.html?service=Talent">Request this →</a></p></div>
+            </details>
+            <details class="service-card">
+              <summary><span class="service-number">04</span><span>Photography</span></summary>
+              <div class="service-info"><p>Pictures that carry the brand. Shoots, portraits and campaign photography with 018 Productions, planned around what the work has to do, not just how it looks.</p><p><a href="https://www.instagram.com/018productions/" target="_blank" rel="noopener">@018productions ↗</a><a href="request.html?service=Photography">Request this →</a></p></div>
+            </details>
+            <details class="service-card">
+              <summary><span class="service-number">05</span><span>Events</span></summary>
+              <div class="service-info"><p>Events people turn up for. Production, promotion and live experiences, with the line-up, promo and content working as one plan.</p><p><strong>UP NEXT //</strong> Klerksdorp Summer Blow · 19 Dec 2026 · New Axis at Thys Joint.</p><p><a href="summerblow.html">Summer Blow details →</a><a href="request.html?service=Events">Request this →</a></p></div>
+            </details>
+            <details class="service-card">
+              <summary><span class="service-number">06</span><span>Branding</span></summary>
+              <div class="service-info"><p>A brand that holds up beyond the logo: identity, visual systems, campaign creative, character design and brand world-building.</p><p><a href="branding.html">See the work →</a><a href="request.html?service=Branding">Request this →</a></p></div>
+            </details>
+            <details class="service-card">
+              <summary><span class="service-number">07</span><span>Collaborations</span></summary>
+              <div class="service-info"><p>Proof of the work and who it was with. People and brands we have worked with, and the posts that show it.</p><p><a href="collabs.html">See collaborations →</a><a href="request.html?service=Other">Propose a collaboration →</a></p></div>
+            </details>
+          </div>
           <div class="actions">
             <a class="button gold" href="request.html">Get a quote</a>
             <a class="button black" href="work.html#join">Collaborate with us</a>
