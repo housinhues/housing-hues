@@ -1,0 +1,12 @@
+{
+  "name": "housing-hues",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env.local server.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "check": "node --check server.cjs && node --check lib/enquiries.cjs",
+    "build": "python3 scripts/prepare_site.py"
+  },
+  "engines": { "node": ">=22" }
+}

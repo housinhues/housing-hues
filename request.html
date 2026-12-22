@@ -1,64 +1,175 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Request · Housing Hues</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="site.css">
-<style>
-form{display:grid;gap:12px;margin-top:12px}form[hidden]{display:none}.wa{margin-top:12px}
-label{display:grid;gap:6px;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
-input,textarea,select{font:inherit;font-size:16px;letter-spacing:0;text-transform:none;color:var(--fg);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:4px;padding:12px;width:100%;min-height:46px}
-select option{color:#000}
-textarea{min-height:110px;resize:vertical}
-input:focus,textarea:focus,select:focus{outline:2px solid var(--gold);outline-offset:1px}
-.send,.wa{display:block;text-align:center;text-decoration:none;font:inherit;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:#000;background:var(--gold);border:0;border-radius:4px;padding:14px;min-height:48px;cursor:pointer}
-.send:disabled{opacity:.5;cursor:default}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.card p.ok{color:#b6ff3d}.card p.err{color:#ff8a7a}
-.cs{display:flex;align-items:flex-start;gap:10px;text-transform:none;letter-spacing:0;font-size:.8rem;color:var(--dim)}.cs input{margin-top:3px;flex:none;width:auto}.cs a{color:var(--gold)}
-</style>
-<script defer src="/_vercel/insights/script.js"></script></head><body>
-<div class="top"><a href="index.html">← Housing Hues</a><h1>Request</h1><p class="sub">// Tell us what you need</p></div>
-<main><article class="card">
-  <form id="f" novalidate>
-    <label>Name<input name="name" maxlength="80" autocomplete="name" required></label>
-    <label>Phone, WhatsApp or email<input name="contact" maxlength="120" autocomplete="off" required></label>
-    <label>What do you need
-      <select name="service"><option>Digital</option><option>Social media</option><option>Photography</option><option>Events</option><option>Branding</option><option>Talent</option><option>Other</option></select></label>
-    <label>When<input name="timeline" maxlength="80" placeholder="e.g. before 19 Dec"></label>
-    <label>Budget (optional)<input name="budget" maxlength="60" placeholder="e.g. R5 000"></label>
-    <label>Details<textarea name="message" maxlength="800"></textarea></label>
-    <label class="cs"><input type="checkbox" name="consent" value="1"><span>I agree Housing Hues can use these details to reply to me. <a href="privacy.html" target="_blank">Privacy</a></span></label>
-    <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-    <button class="send" id="send" type="submit">Send request</button>
-    <p class="err" id="er" hidden>Couldn’t send that. Check your name and contact and try again.</p>
-  </form>
-  <div id="done" hidden>
-    <p class="ok" style="color:#b6ff3d">Received. We'll be in touch.</p>
-    <p>Want a faster reply? Send it on WhatsApp too.</p>
-    <a class="wa" id="wa" target="_blank" rel="noopener">Open WhatsApp ↗</a>
-  </div>
-</article></main>
-<script>
-(function(){
-var API='https://hxcskyrsgvojixtjtjlx.supabase.co/rest/v1/enquiries',K='sb_publishable_uy9UK3ULBgv5Ebhx29_YLw_nQh7PuH3',NUM='27604561732';
-try{var q=new URLSearchParams(location.search).get('service'),sel=document.querySelector('select[name=service]');if(q)[].forEach.call(sel.options,function(o){if(o.value===q)sel.value=q})}catch(e){}
-var f=document.getElementById('f'),btn=document.getElementById('send'),er=document.getElementById('er'),done=document.getElementById('done');
-f.addEventListener('submit',function(e){
-  e.preventDefault();er.hidden=true;
-  var d=new FormData(f);if(d.get('website'))return;
-  if(!d.get('consent')){er.textContent='Tick the box to continue.';er.hidden=false;return}
-  er.textContent='Couldn’t send that. Check your name and contact and try again.';
-  var v=function(k){return (d.get(k)||'').trim()},name=v('name'),contact=v('contact');
-  if(!name||contact.length<3){er.hidden=false;return}
-  var row={name:name,contact:contact,service:v('service'),timeline:v('timeline')||null,budget:v('budget')||null,message:v('message')||null};
-  btn.disabled=true;
-  fetch(API,{method:'POST',headers:{apikey:K,Authorization:'Bearer '+K,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(row)})
-  .then(function(r){if(!r.ok)throw 0;
-    var t='Hi Housing Hues, I just sent a request.\nName: '+name+'\nNeed: '+row.service+(row.timeline?'\nWhen: '+row.timeline:'')+(row.budget?'\nBudget: '+row.budget:'')+(row.message?'\n'+row.message:'');
-    document.getElementById('wa').href='https://wa.me/'+NUM+'?text='+encodeURIComponent(t);
-    f.hidden=true;done.hidden=false})
-  .catch(function(){er.hidden=false;btn.disabled=false});
-});
-})();
-</script>
-</body></html>
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Start a project · Housing Hues</title>
+<link href="site.css" rel="stylesheet"/>
+<link href="request.css" rel="stylesheet"/>
+<script defer="" src="request.js"></script>
+<meta content="Tell Housing Hues what you need. Send a service-specific enquiry for creative work, talent, events, proposals or operational project support." name="description"/><meta content="Start a project · Housing Hues" property="og:title"/><meta content="Tell Housing Hues what you need. Send a service-specific enquiry for creative work, talent, events, proposals or operational project support." property="og:description"/><meta content="website" property="og:type"/><meta content="Housing Hues" property="og:site_name"/><meta content="https://www.housinghues.co.za/request.html" property="og:url"/><meta content="https://www.housinghues.co.za/index-home-gallery.webp" property="og:image"/><meta content="Housing Hues Marble Muse visual direction" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="Start a project · Housing Hues" name="twitter:title"/><meta content="Tell Housing Hues what you need. Send a service-specific enquiry for creative work, talent, events, proposals or operational project support." name="twitter:description"/><meta content="https://www.housinghues.co.za/index-home-gallery.webp" name="twitter:image"/><link href="https://www.housinghues.co.za/request.html" rel="canonical"/><link href="/img/hh-icon.webp" rel="icon" type="image/webp"/></head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header=""><a aria-label="Housing Hues home" class="wordmark" href="/">Housing Hues<small>Creative &amp; operational agency</small></a><nav aria-label="Primary navigation" class="primary-nav"><a href="/work.html">Work</a><a href="/services.html">Services</a><a href="/about.html">About</a><a aria-current="page" class="nav-cta" href="/request.html">Start a project</a></nav></header>
+<main class="page-shell" id="main">
+<section aria-labelledby="request-title" class="page-intro">
+<p class="eyebrow">Start a project</p>
+<h1 id="request-title">Tell us what<br/>you have in mind.</h1>
+<p class="lead">A brief is enough to start. Choose a service, tell us what you need, and we’ll take it from there.</p>
+</section>
+<div class="request-layout">
+<section aria-labelledby="form-title" class="request-panel">
+<h2 id="form-title">Your enquiry</h2>
+<p class="help" id="required-help">Name, email, service, message and consent are required. Everything else is optional.</p>
+<noscript>
+<p class="notice">This form needs JavaScript to submit securely. Please <a href="mailto:housinghues@gmail.com">email housinghues@gmail.com</a> or <a href="https://wa.me/27604561732" rel="noopener noreferrer" target="_blank">open WhatsApp</a> instead. Nothing is sent automatically.</p>
+</noscript>
+<form action="/api/enquiries" aria-describedby="required-help" id="request-form" method="post">
+<fieldset id="request-fields">
+<legend class="request-sr-only">Enquiry details</legend>
+<div class="grid request-contact-grid">
+<label class="field" for="request-name">Name
+                <input autocomplete="name" id="request-name" maxlength="80" name="name" required=""/>
+</label>
+<label class="field" for="request-email">Email
+                <input autocomplete="email" id="request-email" maxlength="254" name="email" required="" type="email"/>
+</label>
+</div>
+<label class="field" for="request-service">Service
+              <select aria-controls="request-talent-details request-event-details request-proposal-details" id="request-service" name="service" required="">
+<option value="">Choose a service</option>
+<option>Digital</option>
+<option>Social media</option>
+<option>Talent</option>
+<option>Photography</option>
+<option>Events</option>
+<option>Branding</option>
+<option>Collaborations</option>
+<option>General quote</option>
+<option>Proposal or documentation support</option>
+<option>Not sure yet</option>
+</select>
+</label>
+<label class="field" for="request-message">What do you need?
+              <textarea id="request-message" maxlength="4000" name="message" placeholder="A little about the project, the support you need and what you’d like to achieve." required="" rows="5"></textarea>
+</label>
+<fieldset class="request-project-details" disabled="" hidden="" id="request-talent-details">
+<legend>Talent details <span class="help">(optional)</span></legend>
+<p class="help">Availability and booking terms are confirmed by enquiry, not by submitting this form.</p>
+<label class="field" for="request-talent">Talent or artist
+                <input id="request-talent" maxlength="120" name="talent" placeholder="Name, or leave blank for a recommendation"/>
+</label>
+<div class="grid request-contact-grid">
+<label class="field" for="request-talent-date">Preferred date
+                  <input id="request-talent-date" name="talentDate" type="date"/>
+</label>
+<label class="field" for="request-talent-location">Venue or location
+                  <input id="request-talent-location" maxlength="160" name="talentLocation"/>
+</label>
+</div>
+</fieldset>
+<fieldset class="request-project-details" disabled="" hidden="" id="request-event-details">
+<legend>Event details <span class="help">(optional)</span></legend>
+<label class="field" for="request-event-type">Event or support needed
+                <input id="request-event-type" maxlength="160" name="eventType" placeholder="For example, event coordination or campaign support"/>
+</label>
+<div class="grid request-contact-grid">
+<label class="field" for="request-event-date">Planned date
+                  <input id="request-event-date" name="eventDate" type="date"/>
+</label>
+<label class="field" for="request-event-location">Venue or location
+                  <input id="request-event-location" maxlength="160" name="eventLocation"/>
+</label>
+</div>
+</fieldset>
+<fieldset class="request-project-details" disabled="" hidden="" id="request-proposal-details">
+<legend>Proposal or documentation details <span class="help">(optional)</span></legend>
+<label class="field" for="request-support-type">Support needed
+                <select id="request-support-type" name="supportType">
+<option value="">Choose if known</option>
+<option>Proposal support</option>
+<option>Project or stakeholder documentation</option>
+<option>Agreement administration</option>
+<option>Research-supported campaign planning</option>
+<option>Coordination</option>
+<option>Not sure yet</option>
+</select>
+</label>
+<p class="help">Agreement administration is administrative support, not legal advice. Please don’t send confidential agreements through this form.</p>
+</fieldset>
+<details class="request-optional" id="request-optional">
+<summary>Add project context <span class="help">(optional)</span></summary>
+<div class="request-optional-content">
+<div class="grid request-contact-grid">
+<label class="field" for="request-organisation">Organisation
+                    <input autocomplete="organization" id="request-organisation" maxlength="120" name="organisation"/>
+</label>
+<label class="field" for="request-phone">Phone or WhatsApp
+                    <input autocomplete="tel" id="request-phone" maxlength="40" name="phone" type="tel"/>
+</label>
+<label class="field" for="request-timeline">Timeline
+                    <input id="request-timeline" list="request-timelines" maxlength="80" name="timeline" placeholder="Choose a suggestion or type a date"/>
+<datalist id="request-timelines"><option value="Not sure yet"></option><option value="Within a month"></option><option value="In 1–3 months"></option><option value="In 3–6 months"></option></datalist>
+</label>
+<label class="field" for="request-budget">Budget
+                    <input id="request-budget" list="request-budgets" maxlength="60" name="budget" placeholder="An amount, range or Not sure yet"/>
+<datalist id="request-budgets"><option value="Not sure yet"></option></datalist>
+</label>
+</div>
+<label class="field" for="request-links">Supporting links
+                  <textarea aria-describedby="request-links-help" id="request-links" maxlength="1500" name="links" placeholder="https://example.com/brief" rows="2"></textarea>
+<span class="help" id="request-links-help">One public http:// or https:// URL per line. Use links rather than uploads; don’t share sensitive personal information.</span>
+</label>
+</div>
+</details>
+<label class="request-consent" for="request-consent">
+<input id="request-consent" name="consent" required="" type="checkbox" value="true"/>
+<span>I agree that Housing Hues may use these details to respond to my enquiry. <a href="privacy.html">Read the privacy notice</a>.</span>
+</label>
+<div aria-hidden="true" class="request-honeypot">
+<label for="request-website">Leave this field empty</label>
+<input autocomplete="off" id="request-website" name="website" tabindex="-1"/>
+</div>
+</fieldset>
+<div class="actions">
+<button class="button gold" disabled="" id="request-submit" type="submit">Send enquiry</button>
+</div>
+<p class="help request-submit-note">Submitting is an enquiry, not a confirmed booking. We’ll show a reference only when the server confirms your enquiry has been saved.</p>
+<p aria-live="polite" class="help" hidden="" id="request-progress" role="status"></p>
+<div class="notice" hidden="" id="request-error" role="alert" tabindex="-1">
+<p class="error" id="request-error-message"></p>
+<p class="help">Your entries are still here. Retry with the same submission ID, or contact us below. We cannot confirm receipt until you see a reference.</p>
+<button class="button" hidden="" id="request-revised" type="button">Use a new ID for these revised details</button>
+<p class="help" hidden="" id="request-revised-help">A new ID starts a separate submission. Your earlier attempt may already be saved; contact us to check if you want to avoid a duplicate.</p>
+</div>
+</form>
+<section aria-labelledby="request-success-title" class="notice request-success" hidden="" id="request-success" tabindex="-1">
+<h2 id="request-success-title">Your enquiry is saved.</h2>
+<p>Reference: <strong id="request-reference"></strong></p>
+<p id="request-notification" role="status"></p>
+<p class="help">This confirms storage of your enquiry, not project acceptance or talent availability. Keep your reference for follow-up.</p>
+<button class="button" id="request-new" type="button">Start another enquiry</button>
+</section>
+</section>
+<aside aria-labelledby="request-contact-title" class="request-aside">
+<p class="eyebrow">Prefer a conversation?</p>
+<h2 id="request-contact-title">Get in touch.</h2>
+<p>You can also contact Housing Hues directly. If the form can’t confirm receipt, email or WhatsApp is an alternative.</p>
+<div class="actions request-fallbacks">
+<a class="text-link" href="mailto:housinghues@gmail.com" id="request-email-link">Email Housing Hues</a>
+<a class="button black" href="https://wa.me/27604561732" id="request-whatsapp-link" rel="noopener noreferrer" target="_blank">Open WhatsApp ↗</a>
+</div>
+<p class="help">Also listed: <a href="mailto:info@housinghues.co.za">info@housinghues.co.za</a>.</p>
+<p class="help" id="request-fallback-help">These links open your own email app or WhatsApp. You choose whether to send a message; opening a link does not send it.</p>
+<div class="request-aside-note">
+<h3>Still shaping the brief?</h3>
+<p>Choose “Not sure yet”. A few lines about your idea are enough to begin the conversation.</p>
+<a class="text-link" href="services.html">Explore our services →</a>
+</div>
+</aside>
+</div>
+</main>
+<footer class="site-footer" data-site-footer=""><div><p class="footer-brand">Housing Hues</p><p>Klerksdorp, South Africa<br/>Creative direction. Practical delivery.</p><p class="footer-note">© 2026 Housing Hues</p></div><nav aria-label="Explore and contact" class="footer-links"><a href="/work.html">Selected work</a><a href="/services.html">Services</a><a href="/summerblow.html">Events</a><a href="/talent.html">Talent</a><a href="/branding.html">Branding</a><a href="/collabs.html">Collaborations</a><a href="/privacy.html">Privacy</a><a href="mailto:info@housinghues.co.za">info@housinghues.co.za</a><a href="tel:+27604561732">+27 60 456 1732</a><a href="https://wa.me/27604561732" rel="noopener noreferrer" target="_blank">WhatsApp ↗</a></nav></footer>
+<script defer="" src="/_vercel/insights/script.js"></script></body>
+</html>

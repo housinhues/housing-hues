@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.test-output/
+screenshots/
+*.log
+public/
+__pycache__/
+*.pyc

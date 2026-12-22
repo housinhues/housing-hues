@@ -1,0 +1,26 @@
+.services-page .services-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center;max-width:none}
+.services-page .services-intro>div>p:not(.eyebrow){max-width:610px}
+.services-page .services-visual{border:1px solid var(--line);background:var(--panel);padding:12px}
+.services-page .services-visual img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.services-page .services-visual figcaption{margin:12px 4px 2px}
+.services-page .services-index{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 40px}
+.services-page .services-index a{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;border:1px solid var(--line);border-radius:999px;font-size:14px;text-decoration:none}
+.services-page .services-index a:hover{border-color:var(--accent);background:var(--panel)}
+.services-page .services-scope{max-width:690px;margin-bottom:28px}
+.services-page .services-card{display:flex;flex-direction:column;scroll-margin-top:24px}
+.services-page .services-card>h3{font-size:14px;letter-spacing:0;line-height:1.5;margin:8px 0 6px}
+.services-page .services-card>ul{margin:0 0 20px;color:var(--muted);font-size:15px}
+.services-page .services-card>p.help{font-size:13px}
+.services-page .services-evidence{margin-top:auto;padding-top:20px;border-top:1px solid var(--line)}
+.services-page .services-evidence .eyebrow{font-size:10px;letter-spacing:1.5px;margin-bottom:8px}
+.services-page .services-evidence-links{display:flex;flex-wrap:wrap;gap:4px 20px}
+.services-page .services-evidence-links a{display:inline-flex;align-items:center;min-height:44px}
+.services-page .services-card .actions{margin-top:18px}
+.services-page .services-card-wide{grid-column:1/-1}
+.services-page .services-card-wide>p,.services-page .services-card-wide>ul{max-width:780px}
+.services-page .services-support-grid{margin-top:28px}
+.services-page .services-support-grid .card p{margin-bottom:0;font-size:15px}
+.services-page #operational-support{scroll-margin-top:24px}
+.services-page .cta-panel .text-link{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+@media(max-width:820px){.services-page .services-intro{grid-template-columns:1fr;gap:28px}.services-page .services-visual{max-width:540px}.services-page .services-visual img{aspect-ratio:16/9}.services-page .services-index{margin-bottom:28px}.services-page .services-card-wide{grid-column:auto}}
+@media(max-width:420px){.services-page .services-index a{padding:8px 14px}.services-page .services-intro .actions{align-items:flex-start}.services-page .services-card .button{width:100%}}

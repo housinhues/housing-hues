@@ -1,236 +1,320 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Selected Work | Housing Hues</title>
-  <meta name="description" content="Selected digital builds, creative work and live experiences from Housing Hues.">
-  <link rel="canonical" href="https://www.housinghues.co.za/work.html">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Selected Work | Housing Hues">
-  <meta property="og:description" content="Selected digital builds, creative work and live experiences from Housing Hues.">
-  <meta property="og:image" content="https://www.housinghues.co.za/img/summer-blow-poster.webp">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="site.css">
-  <link rel="stylesheet" href="work.css">
-  <script defer src="/_vercel/insights/script.js"></script>
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Selected work &amp; project evidence · Housing Hues</title>
+<link href="site.css" rel="stylesheet"/>
+<link href="work.css" rel="stylesheet"/>
+<script defer="" src="work.js"></script>
+<meta content="Explore Housing Hues project evidence, digital work, collaborations, talent and event listings with clear roles and credited partners." name="description"/><meta content="Selected work &amp; project evidence · Housing Hues" property="og:title"/><meta content="Explore Housing Hues project evidence, digital work, collaborations, talent and event listings with clear roles and credited partners." property="og:description"/><meta content="website" property="og:type"/><meta content="Housing Hues" property="og:site_name"/><meta content="https://www.housinghues.co.za/work.html" property="og:url"/><meta content="https://www.housinghues.co.za/index-home-gallery.webp" property="og:image"/><meta content="Housing Hues Marble Muse visual direction" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="Selected work &amp; project evidence · Housing Hues" name="twitter:title"/><meta content="Explore Housing Hues project evidence, digital work, collaborations, talent and event listings with clear roles and credited partners." name="twitter:description"/><meta content="https://www.housinghues.co.za/index-home-gallery.webp" name="twitter:image"/><link href="https://www.housinghues.co.za/work.html" rel="canonical"/><link href="/img/hh-icon.webp" rel="icon" type="image/webp"/></head>
 <body class="work-page">
-  <header class="top">
-    <a href="index.html">← Housing Hues</a>
-    <h1>Work</h1>
-    <p class="sub">Selected work / digital · creative · live</p>
-    <p class="intro-line">A closer look at the projects, people and experiences we’re building with.</p>
-  </header>
-
-  <main class="portfolio-main" aria-label="Housing Hues selected work">
-    <div class="portfolio-heading">
-      <div>
-        <span class="eyebrow">Project archive</span>
-        <h2>Made with intent.</h2>
-      </div>
-      <p id="project-count" class="project-count" role="status">Loading published projects…</p>
-    </div>
-
-    <nav class="filters" id="filters" role="group" aria-label="Filter projects by type">
-      <button type="button" data-filter="all" aria-pressed="true">All work <span data-count="all">—</span></button>
-      <button type="button" data-filter="events" aria-pressed="false">Events <span data-count="events">—</span></button>
-      <button type="button" data-filter="websites" aria-pressed="false">Websites <span data-count="websites">—</span></button>
-      <button type="button" data-filter="creative" aria-pressed="false">Creative <span data-count="creative">—</span></button>
-    </nav>
-    <p id="filter-status" class="filter-status" aria-live="polite"></p>
-
-    <div id="list" class="project-grid" aria-live="polite" aria-busy="true">
-      <p class="load-message">Loading work…</p>
-    </div>
-  </main>
-
-  <section id="join" class="join-section" aria-labelledby="join-title">
-    <div class="join-copy">
-      <span class="eyebrow">Open call / two ways in</span>
-      <h2 id="join-title">Get in on it.</h2>
-      <p>Housing Hues brings creative people, ideas and support into the same room. Choose your path and tell us what you have in mind.</p>
-      <p class="join-note">No pitch deck needed. A clear note and a way to reach you is enough to start.</p>
-    </div>
-    <div class="join-panel">
-      <div class="paths" id="paths" role="group" aria-label="Choose how to get involved">
-        <button type="button" data-p="creator" aria-pressed="true">Creator</button>
-        <button type="button" data-p="backer" aria-pressed="false">Backer</button>
-      </div>
-      <form id="f" novalidate>
-        <div class="form-heading">
-          <span id="form-kicker" class="eyebrow">For creators</span>
-          <h3 id="ttl">Creators</h3>
-          <p id="sub">Show us what you make.</p>
-        </div>
-        <label>Name<input name="name" maxlength="80" autocomplete="name" required></label>
-        <label>Phone, WhatsApp or email<input name="contact" maxlength="120" autocomplete="off" required></label>
-        <label><span id="fl">Your craft</span><input name="focus" maxlength="120"></label>
-        <label><span id="ll">Link to your work (optional)</span><input name="link" type="url" inputmode="url" maxlength="300" placeholder="https://"></label>
-        <label>Message (optional)<textarea name="message" maxlength="600"></textarea></label>
-        <label class="consent"><input type="checkbox" name="consent" value="1"><span>I agree Housing Hues can use these details to reply to me. <a href="privacy.html" target="_blank" rel="noopener">Privacy</a></span></label>
-        <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-        <button class="send" id="send" type="submit">Send</button>
-        <p class="form-message success" id="ok" role="status" hidden>Received. We’ll be in touch.</p>
-        <p class="form-message error" id="er" role="alert" hidden>Couldn’t send that. Check your details and try again.</p>
-      </form>
-    </div>
-  </section>
-
-  <footer class="work-footer">
-    <span>Your vision, our architecture.</span>
-    <a href="privacy.html">Privacy</a>
-  </footer>
-
-  <script>
-  (function(){
-    var URL_='https://hxcskyrsgvojixtjtjlx.supabase.co/rest/v1/work?select=*&published=eq.true&order=sort_order.asc&limit=50';
-    var KEY='sb_publishable_uy9UK3ULBgv5Ebhx29_YLw_nQh7PuH3';
-    var list=document.getElementById('list');
-    var count=document.getElementById('project-count');
-    var filterStatus=document.getElementById('filter-status');
-    var activeFilter='all';
-    var localPreview={'018 Productions':'img/018-productions-logo.webp'};
-    var copy={
-      'Easy Chanaa':'Website build for the Easy Chanaa clothing brand.',
-      'Skapie Snaps':'A versatile, arts-led creative content practice.',
-      'Avoida Apparel':'Website build for Avoida Apparel.',
-      'Weshop':'Website build for Weshop.',
-      '018 Productions':'A live website for a creative production company based in Klerksdorp.'
-    };
-    function el(tag,cls,text){var n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined&&text!==null)n.textContent=text;return n}
-    function safeURL(url){return typeof url==='string'&&(/^https?:\/\//i.test(url)||/^img\/[\w.\-]+$/.test(url))?url:null}
-    function category(item){
-      var text=((item.label||'')+' '+(item.title||'')).toLowerCase();
-      if(text.indexOf('event')!==-1||text.indexOf('summer blow')!==-1)return 'events';
-      if(text.indexOf('creative')!==-1||text.indexOf('content')!==-1||text.indexOf('skapie')!==-1)return 'creative';
-      return 'websites';
-    }
-    function categoryName(value){return value==='events'?'Event':value==='creative'?'Creative':'Website'}
-    function statusText(item){
-      var label=item.label||'';
-      if(/held/i.test(label))return 'Held · 19 Dec 2026';
-      if(/in progress/i.test(label))return 'In progress';
-      if(/live/i.test(label))return 'Live';
-      return label||categoryName(category(item));
-    }
-    function addExternalLink(parent,url,label){
-      var safe=safeURL(url);if(!safe||!/^https?:/i.test(safe))return;
-      var a=el('a','project-link',label+' ↗');a.href=safe;a.target='_blank';a.rel='noopener noreferrer';parent.appendChild(a);
-    }
-    function makeVisual(item){
-      var src=safeURL(item.image_url)||localPreview[item.title];
-      var box=el('div','project-visual');
-      if(src){
-        box.classList.add('project-visual--image');
-        var img=el('img','');img.src=src;img.alt=item.title==='018 Productions'?'018 Productions logo':'Project artwork for '+item.title;img.loading='lazy';img.decoding='async';box.appendChild(img);
-        if(item.title==='018 Productions')box.appendChild(el('span','visual-caption','Live website'));
-      }else{
-        box.classList.add('project-visual--type');
-        var words=(item.title||'').trim().split(/\s+/),initials=words.map(function(word){return word.charAt(0)}).join('').slice(0,2).toUpperCase();
-        box.appendChild(el('span','visual-kicker',categoryName(category(item))+' / '+statusText(item)));
-        box.appendChild(el('strong','visual-mark',initials));
-        box.appendChild(el('span','visual-caption',/in progress/i.test(item.label||'')?'No public preview yet':'Open the linked profile for current work'));
-      }
-      return box;
-    }
-    function makeCard(item){
-      var kind=category(item),card=el('article','project-card');
-      card.dataset.category=kind;
-      card.appendChild(makeVisual(item));
-      var meta=el('div','project-meta');
-      meta.appendChild(el('span','status-pill '+(/live/i.test(item.label||'')?'is-live':/held/i.test(item.label||'')?'is-held':/in progress/i.test(item.label||'')?'is-progress':'is-creative'),statusText(item)));
-      meta.appendChild(el('span','category-label',categoryName(kind)));
-      card.appendChild(meta);
-      card.appendChild(el('h3','',item.title||'Untitled project'));
-      card.appendChild(el('p','project-description',copy[item.title]||item.description||''));
-      var footer=el('div','project-card-footer');
-      var links=Array.isArray(item.links)?item.links:[];
-      if(item.title==='018 Productions')addExternalLink(footer,'https://018-productions.vercel.app/','Open live site');
-      else if(links.length){links.forEach(function(link){addExternalLink(footer,link.url,link.label||'View project')})}
-      if(footer.children.length)card.appendChild(footer);
-      return card;
-    }
-    function makeFact(label,value){
-      var cell=el('div','case-fact');cell.appendChild(el('span','fact-label',label));cell.appendChild(el('strong','',value));return cell;
-    }
-    function makeFeatured(item){
-      var card=el('article','project-feature');card.dataset.category='events';
-      var art=el('div','feature-art');
-      var img=el('img','');img.src='img/summer-blow-poster.webp';img.alt='Klerksdorp Summer Blow event poster, held 19 December 2026';img.width=720;img.height=510;img.loading='lazy';img.decoding='async';art.appendChild(img);
-      art.appendChild(el('span','feature-ribbon','Event archive / held'));
-      var body=el('div','feature-body');
-      body.appendChild(el('span','eyebrow','Featured project / event case study'));
-      body.appendChild(el('h2','',item.title||'Klerksdorp Summer Blow'));
-      body.appendChild(el('p','feature-intro','A live event at New Axis at Thys Joint, Klerksdorp, held on 19 December 2026.'));
-      var facts=el('div','case-facts');
-      facts.appendChild(makeFact('Date & venue','19 Dec 2026 · New Axis at Thys Joint'));
-      facts.appendChild(makeFact('Artists','Bafana ba Mopresso · Melo x Turner (duo) · Beekay DJ'));
-      facts.appendChild(makeFact('MC','Boyofcheese'));
-      body.appendChild(facts);
-      var partners=el('div','partner-block');partners.appendChild(el('span','fact-label','In collaboration with'));
-      var links=Array.isArray(item.links)?item.links:[];
-      var partnerRow=el('div','partner-links');
-      links.forEach(function(link){addExternalLink(partnerRow,link.url,link.label||'Partner')});
-      if(partnerRow.children.length)partners.appendChild(partnerRow);
-      body.appendChild(partners);
-      var action=el('a','feature-action','Read the event recap →');action.href='summerblow.html';body.appendChild(action);
-      card.appendChild(art);card.appendChild(body);return card;
-    }
-    function updateFilters(items){
-      var totals={all:items.length,events:0,websites:0,creative:0};
-      items.forEach(function(item){totals[category(item)]++});
-      Object.keys(totals).forEach(function(key){var node=document.querySelector('[data-count="'+key+'"]');if(node)node.textContent=totals[key]});
-    }
-    function applyFilter(filter){
-      activeFilter=filter;
-      var visible=0,all=list.querySelectorAll('[data-category]');
-      all.forEach(function(card){var show=filter==='all'||card.dataset.category===filter;card.hidden=!show;if(show)visible++});
-      document.querySelectorAll('#filters [data-filter]').forEach(function(button){button.setAttribute('aria-pressed',String(button.dataset.filter===filter))});
-      var labels={all:'projects',events:visible===1?'event':'events',websites:visible===1?'website':'websites',creative:visible===1?'creative project':'creative projects'};
-      filterStatus.textContent='Showing '+visible+' '+labels[filter];
-    }
-    function render(items){
-      list.textContent='';list.setAttribute('aria-busy','false');
-      if(!Array.isArray(items)||!items.length){list.appendChild(el('p','load-message','No published projects are available yet.'));count.textContent='No published projects';return}
-      count.textContent=items.length+' published projects';
-      var featured=items.find(function(item){return /^Klerksdorp Summer Blow/i.test(item.title||'')});
-      if(featured)list.appendChild(makeFeatured(featured));
-      items.filter(function(item){return item!==featured}).forEach(function(item){list.appendChild(makeCard(item))});
-      updateFilters(items);applyFilter(activeFilter);
-    }
-    document.getElementById('filters').addEventListener('click',function(event){var button=event.target.closest('[data-filter]');if(button)applyFilter(button.dataset.filter)});
-    fetch(URL_,{headers:{apikey:KEY,Authorization:'Bearer '+KEY}}).then(function(response){if(!response.ok)throw new Error('Portfolio request failed');return response.json()}).then(render).catch(function(){list.textContent='';list.setAttribute('aria-busy','false');list.appendChild(el('p','load-message','Couldn’t load the work right now. Please try again shortly.'));count.textContent='Portfolio temporarily unavailable'});
-  })();
-  </script>
-  <script>
-  (function(){
-    var API='https://hxcskyrsgvojixtjtjlx.supabase.co/rest/v1/contributions';
-    var KEY='sb_publishable_uy9UK3ULBgv5Ebhx29_YLw_nQh7PuH3';
-    var path='creator',form=document.getElementById('f'),button=document.getElementById('send'),ok=document.getElementById('ok'),error=document.getElementById('er');
-    var text={
-      creator:{title:'Creators',kicker:'For creators',sub:'Show us what you make.',focus:'Your craft',link:'Link to your work (optional)'},
-      backer:{title:'Backers',kicker:'For backers',sub:'Tell us what you want to be part of.',focus:'What interests you',link:'Link, e.g. your company or profile (optional)'}
-    };
-    document.getElementById('paths').addEventListener('click',function(event){
-      var choice=event.target.closest('button[data-p]');if(!choice)return;path=choice.dataset.p;
-      Array.prototype.forEach.call(this.children,function(item){item.setAttribute('aria-pressed',String(item===choice))});
-      var view=text[path];document.getElementById('ttl').textContent=view.title;document.getElementById('form-kicker').textContent=view.kicker;document.getElementById('sub').textContent=view.sub;document.getElementById('fl').textContent=view.focus;document.getElementById('ll').textContent=view.link;ok.hidden=error.hidden=true;
-    });
-    form.addEventListener('submit',function(event){
-      event.preventDefault();ok.hidden=error.hidden=true;
-      var data=new FormData(form);if(data.get('website'))return;
-      if(!data.get('consent')){error.textContent='Tick the box to continue.';error.hidden=false;return}
-      error.textContent='Couldn’t send that. Check your details and try again.';
-      var name=(data.get('name')||'').trim(),contact=(data.get('contact')||'').trim(),link=(data.get('link')||'').trim();
-      if(!name||contact.length<3||(link&&!/^https?:\/\//i.test(link))){error.hidden=false;return}
-      button.disabled=true;
-      fetch(API,{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({path:path,name:name,contact:contact,focus:(data.get('focus')||'').trim()||null,link:link||null,message:(data.get('message')||'').trim()||null})})
-      .then(function(response){if(!response.ok)throw new Error('Submission failed');form.reset();ok.hidden=false})
-      .catch(function(){error.hidden=false})
-      .then(function(){button.disabled=false});
-    });
-  })();
-  </script>
-</body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header=""><a aria-label="Housing Hues home" class="wordmark" href="/">Housing Hues<small>Creative &amp; operational agency</small></a><nav aria-label="Primary navigation" class="primary-nav"><a aria-current="page" href="/work.html">Work</a><a href="/services.html">Services</a><a href="/about.html">About</a><a class="nav-cta" href="/request.html">Start a project</a></nav></header>
+<main class="page-shell" id="main">
+<div class="page-intro">
+<p class="eyebrow">Housing Hues / Selected work</p>
+<h1>The work.<br/>The evidence.</h1>
+<p class="lead">Websites, identities, campaigns and creative collaborations. A closer look at what we made, who was involved and what the source material actually shows.</p>
+<div class="actions">
+<a class="button black" href="#archive">Explore the archive</a>
+<a class="button" href="#join">Collaborate with us</a>
+</div>
+</div>
+<section aria-labelledby="featured-title" class="section work-feature">
+<div class="work-feature-visual">
+<figure>
+<img alt="018 Productions logo" decoding="async" fetchpriority="high" height="787" src="img/018-productions-logo.webp" width="1027"/>
+<figcaption>Original project logo. Website build by Housing Hues.</figcaption>
+</figure>
+</div>
+<div class="work-feature-copy">
+<p class="eyebrow">Featured project / Digital</p>
+<span class="status work-status-live">Live</span>
+<h2 id="featured-title">018 Productions</h2>
+<p class="lead">A public-facing website for a creative production studio in Klerksdorp.</p>
+<p>Photography, recording, visual production and media coverage, brought together in a website built by Housing Hues.</p>
+<dl class="work-feature-facts">
+<div><dt>Our role</dt><dd>Website build</dd></div>
+<div><dt>Observable result</dt><dd>A working, linked studio website</dd></div>
+</dl>
+<p class="help">Website responded successfully when checked on <time datetime="2026-12-23">23 December 2026</time>. This is not a claim about bookings or business performance.</p>
+<div class="actions">
+<a class="button gold" href="project-018-productions.html">Read the case study</a>
+<a class="text-link" href="https://018-productions.vercel.app/" rel="noopener noreferrer" target="_blank">Visit the website <span class="work-new-window">(opens in a new tab)</span></a>
+</div>
+</div>
+</section>
+<section aria-labelledby="archive-title" class="section" id="archive">
+<div class="section-head">
+<div>
+<p class="eyebrow">Project archive</p>
+<h2 id="archive-title">Made with intent.</h2>
+</div>
+<a class="text-link" href="#case-studies">Read the detailed studies</a>
+</div>
+<p class="work-archive-intro">The six original portfolio projects, alongside documented branding and collaboration work. Projects can sit across more than one of our seven services.</p>
+<details class="work-status-guide">
+<summary>What the statuses mean</summary>
+<dl>
+<dt>Live</dt><dd>A currently linked website that responded successfully at the stated check date. Social profiles are not labelled Live websites.</dd>
+<dt>Completed artwork</dt><dd>A specific finished design deliverable supported by the original artwork and credit. This does not imply a completed business rollout.</dd>
+<dt>Published work / Profile linked</dt><dd>The original source includes public posts or a creative profile. These labels do not confirm performance or the completion of a wider engagement.</dd>
+<dt>In progress · source listing</dt><dd>The original portfolio identifies a website build as in progress. No completed public website is supplied.</dd>
+<dt>Archived listing</dt><dd>A past scheduled event preserved for reference. A date in the past does not establish that the event took place or was completed.</dd>
+</dl>
+</details>
+<div aria-label="Filter project archive by service" class="filters work-filters" hidden="" id="filters" role="group">
+<button aria-controls="project-list" aria-pressed="true" data-filter="all" type="button">All work <span aria-hidden="true" data-filter-count="all">10</span></button>
+<button aria-controls="project-list" aria-pressed="false" data-filter="digital" type="button">Digital <span aria-hidden="true" data-filter-count="digital">4</span></button><button aria-controls="project-list" aria-pressed="false" data-filter="creative" type="button">Creative <span aria-hidden="true" data-filter-count="creative">4</span></button>
+<button aria-controls="project-list" aria-pressed="false" data-filter="social-media" type="button">Social media <span aria-hidden="true" data-filter-count="social-media">2</span></button>
+<button aria-controls="project-list" aria-pressed="false" data-filter="talent" type="button">Talent <span aria-hidden="true" data-filter-count="talent">2</span></button>
+<button aria-controls="project-list" aria-pressed="false" data-filter="photography" type="button">Photography <span aria-hidden="true" data-filter-count="photography">1</span></button>
+<button aria-controls="project-list" aria-pressed="false" data-filter="events" type="button">Events <span aria-hidden="true" data-filter-count="events">2</span></button>
+<button aria-controls="project-list" aria-pressed="false" data-filter="branding" type="button">Branding <span aria-hidden="true" data-filter-count="branding">1</span></button>
+<button aria-controls="project-list" aria-pressed="false" data-filter="collaborations" type="button">Collaborations <span aria-hidden="true" data-filter-count="collaborations">5</span></button>
+</div>
+<noscript><p class="notice">All projects are shown below. Service filtering is available when JavaScript is enabled.</p></noscript>
+<p aria-atomic="true" aria-live="polite" class="work-project-count" id="project-count" role="status">10 projects in the archive. Showing all services.</p>
+<div class="grid work-project-grid" id="project-list">
+<!-- Original published Work source and linked website checked 23 December 2026. -->
+<article aria-labelledby="archive-018-title" class="card work-project-card" data-categories="digital" data-project="">
+<img alt="018 Productions logo" class="work-card-image work-logo-image" decoding="async" height="787" loading="lazy" src="img/018-productions-logo.webp" width="1027"/>
+<p class="work-card-category">Digital</p>
+<span class="status work-status-live">Live</span>
+<h3 id="archive-018-title">018 Productions</h3>
+<p>A website built by Housing Hues for a Klerksdorp studio working in photography, recording, visual production and media coverage.</p>
+<p class="help">Linked website checked 23 December 2026.</p>
+<div class="actions">
+<a class="text-link" href="project-018-productions.html">Website case study</a>
+<a class="text-link" href="https://018-productions.vercel.app/" rel="noopener noreferrer" target="_blank">Visit site <span class="work-new-window">(new tab)</span></a>
+</div>
+</article>
+<article aria-labelledby="archive-masiu-title" class="card work-project-card" data-categories="branding creative" data-project="">
+<img alt="Masiu Pinacon Hub logo with the tagline Refresh. Refill. Relax." class="work-card-image work-logo-image" decoding="async" height="563" loading="lazy" src="img/masiu-pinacon-hub.webp" width="900"/>
+<p class="work-card-category">Branding</p>
+<span class="status">Completed artwork · logo &amp; palette</span>
+<h3 id="archive-masiu-title">Masiu Pinacon Hub</h3>
+<p>A logo and brand palette designed by Housing Hues for a car wash, liquor store and buy &amp; braai business.</p>
+<div class="actions"><a class="text-link" href="project-masiu-pinacon-hub.html">Identity case study</a><a class="text-link" href="branding.html">Branding work</a></div>
+</article>
+<article aria-labelledby="archive-summer-title" class="card work-project-card" data-categories="events collaborations" data-project="">
+<img alt="Original Klerksdorp Summer Blow promotional poster for the scheduled event on 19 December 2026" class="work-card-image work-poster-image" decoding="async" height="510" loading="lazy" src="img/summer-blow-poster.webp" width="720"/>
+<p class="work-card-category">Events / Collaborations</p>
+<span class="status">Archived listing</span>
+<h3 id="archive-summer-title">Klerksdorp Summer Blow</h3>
+<p>Originally scheduled for <time datetime="2026-12-19">19 December 2026</time> at New Axis at Thys Joint, Klerksdorp, with Creativeskonnect, Fwesh Visuals and Thys Joint.</p>
+<p class="help">Original poster and artist artwork are preserved. Event completion is not confirmed.</p>
+<div class="actions"><a class="text-link" href="project-summer-blow.html">Artwork &amp; listing study</a><a class="text-link" href="summerblow.html">Event archive</a></div>
+</article>
+<article aria-labelledby="archive-easy-web-title" class="card work-project-card" data-categories="digital" data-project="">
+<p class="work-card-category">Digital</p>
+<span class="status">In progress · source listing</span>
+<h3 id="archive-easy-web-title">Easy Chanaa</h3>
+<p>Website build for the Easy Chanaa clothing brand.</p>
+<p class="help">The original portfolio lists the build as in progress. The public link is the brand profile, not a completed website.</p>
+<div class="actions"><a class="text-link" href="https://www.instagram.com/easychanaa/" rel="noopener noreferrer" target="_blank">Easy Chanaa profile <span class="work-new-window">(new tab)</span></a></div>
+</article>
+<article aria-labelledby="archive-skapie-title" class="card work-project-card" data-categories="collaborations creative" data-project="">
+<p class="work-card-category">Collaborations / Creative practice</p>
+<span class="status">Profile linked</span>
+<h3 id="archive-skapie-title">Skapie Snaps</h3>
+<p>A versatile, arts-led creative content production practice, described in the original portfolio as artsy rather than customer-based.</p>
+<p class="help">The source provides a creative profile, not a defined client brief, delivery status or measured result.</p>
+<div class="actions"><a class="text-link" href="https://www.instagram.com/skapiesnaps" rel="noopener noreferrer" target="_blank">Skapie Snaps profile <span class="work-new-window">(new tab)</span></a></div>
+</article>
+<article aria-labelledby="archive-avoida-title" class="card work-project-card" data-categories="digital" data-project="">
+<p class="work-card-category">Digital</p>
+<span class="status">In progress · source listing</span>
+<h3 id="archive-avoida-title">Avoida Apparel</h3>
+<p>Website build for Avoida Apparel.</p>
+<p class="help">Listed as in progress in the original portfolio. No public website or preview is supplied.</p>
+</article>
+<article aria-labelledby="archive-weshop-title" class="card work-project-card" data-categories="digital" data-project="">
+<p class="work-card-category">Digital</p>
+<span class="status">In progress · source listing</span>
+<h3 id="archive-weshop-title">Weshop</h3>
+<p>Website build for Weshop.</p>
+<p class="help">Listed as in progress in the original portfolio. No public website or preview is supplied.</p>
+</article>
+<!-- Collaboration evidence is preserved in the original collabs.html source. -->
+<article aria-labelledby="archive-easy-campaign-title" class="card work-project-card" data-categories="social-media talent photography collaborations creative" data-project="">
+<p class="work-card-category">Social media / Talent / Photography / Collaborations</p>
+<span class="status">Published work</span>
+<h3 id="archive-easy-campaign-title">Easy Chanaa campaign</h3>
+<p>A brand shoot with multiple models and creators. One shoot, posted across the models’ accounts, creator @uncl3_vida_ and the brand page managed by Housing Hues.</p>
+<p class="help">The source documents the shoot and published posts; it does not provide reach, sales or conversion figures.</p>
+<details class="work-evidence-links">
+<summary>View the original campaign links</summary>
+<ul>
+<li><a href="https://www.instagram.com/easychanaa/" rel="noopener noreferrer" target="_blank">Easy Chanaa brand profile (new tab)</a></li>
+<li><a href="https://www.instagram.com/reel/DdG1A33MbRJ/" rel="noopener noreferrer" target="_blank">Campaign reel 1 (new tab)</a></li>
+<li><a href="https://www.instagram.com/p/Dds8WL9DE7K/" rel="noopener noreferrer" target="_blank">Campaign post 1 (new tab)</a></li>
+<li><a href="https://www.instagram.com/p/DdABKYVkZPZ/" rel="noopener noreferrer" target="_blank">Campaign post 2 (new tab)</a></li>
+<li><a href="https://www.instagram.com/reel/DefJUtkM0QY/" rel="noopener noreferrer" target="_blank">Campaign reel 2 (new tab)</a></li>
+<li><a href="https://www.instagram.com/p/Dd1NhlRjjkm/" rel="noopener noreferrer" target="_blank">Campaign post 3 (new tab)</a></li>
+<li><a href="https://www.instagram.com/uncl3_vida_/p/DdhS1VJAjRt/" rel="noopener noreferrer" target="_blank">@uncl3_vida_ campaign post (new tab)</a></li>
+</ul>
+</details>
+<div class="actions"><a class="text-link" href="collabs.html">Collaboration archive</a></div>
+</article>
+<article aria-labelledby="archive-gibela-title" class="card work-project-card" data-categories="social-media talent collaborations creative" data-project="">
+<p class="work-card-category">Social media / Talent / Collaborations</p>
+<span class="status">Published work</span>
+<h3 id="archive-gibela-title">Maglera Peeps — Gibela dance challenge</h3>
+<p>A dance challenge for Gibela, produced by SXDBOII. The original collaboration credit names Nkosi Mthembu, @maglera.peeps.</p>
+<details class="work-evidence-links">
+<summary>View the original challenge links</summary>
+<ul>
+<li><a href="https://www.instagram.com/maglera.peeps/" rel="noopener noreferrer" target="_blank">Maglera Peeps profile (new tab)</a></li>
+<li><a href="https://www.instagram.com/reel/Ddorb_Asb3w/" rel="noopener noreferrer" target="_blank">Dance challenge reel 1 (new tab)</a></li>
+<li><a href="https://www.instagram.com/reel/DdjVhSasq-H/" rel="noopener noreferrer" target="_blank">Dance challenge reel 2 (new tab)</a></li>
+<li><a href="https://rapture-music.lnk.to/GIBELA" rel="noopener noreferrer" target="_blank">Listen to Gibela (new tab)</a></li>
+</ul>
+</details>
+<div class="actions"><a class="text-link" href="collabs.html">Collaboration archive</a></div>
+</article>
+<article aria-labelledby="archive-blk-title" class="card work-project-card" data-categories="events collaborations" data-project="">
+<p class="work-card-category">Events / Collaborations</p>
+<span class="status">Published work</span>
+<h3 id="archive-blk-title">BLK — SA Musical Carnival</h3>
+<p>Event coverage recorded in the original collaboration archive, with a BLK Lounge profile and an Instagram post as source links.</p>
+<p class="help">The source does not specify coverage formats, event dates, attendance or business outcomes.</p>
+<div class="actions">
+<a class="text-link" href="https://www.instagram.com/blk.lounge_/" rel="noopener noreferrer" target="_blank">BLK Lounge <span class="work-new-window">(new tab)</span></a>
+<a class="text-link" href="https://www.instagram.com/p/DWf98J7DEzV/" rel="noopener noreferrer" target="_blank">Coverage post <span class="work-new-window">(new tab)</span></a>
+</div>
+</article>
+</div>
+<p class="notice" hidden="" id="work-empty">No projects are listed for this service yet. Choose another service or All work to continue.</p>
+<p class="help work-archive-note">A profile or published post is evidence of the listed creative work, not a promise of talent availability. Talent bookings are enquiry-only.</p>
+</section>
+<section aria-labelledby="studies-title" class="section" id="case-studies">
+<div class="section-head">
+<div><p class="eyebrow">In more detail</p><h2 id="studies-title">Brief. Contribution. Evidence.</h2></div>
+</div>
+<p class="work-case-intro">These studies use the strongest available source material. Results describe visible deliverables, not unverified audience or commercial outcomes.</p>
+<nav aria-label="Case studies" class="work-study-nav">
+<a href="project-018-productions.html">018 Productions</a>
+<a href="project-masiu-pinacon-hub.html">Masiu Pinacon Hub</a>
+<a href="project-summer-blow.html">Klerksdorp Summer Blow</a>
+</nav>
+<article aria-labelledby="case-018-title" class="work-case" id="project-018-productions">
+<div class="work-case-heading"><p class="eyebrow">01 / Digital</p><span class="status work-status-live">Live</span></div>
+<h3 class="work-case-title" id="case-018-title">018 Productions — a studio online.</h3>
+<div class="split">
+<div>
+<figure class="work-case-figure work-case-logo">
+<img alt="018 Productions logo from the original portfolio" decoding="async" height="787" loading="lazy" src="img/018-productions-logo.webp" width="1027"/>
+<figcaption>The original studio logo is used as project identification. Housing Hues’ documented role is the website build, not logo design.</figcaption>
+</figure>
+<div class="actions"><a class="button black" href="https://018-productions.vercel.app/" rel="noopener noreferrer" target="_blank">Open the studio website <span class="work-new-window">(new tab)</span></a></div>
+</div>
+<dl class="work-case-details">
+<dt>Brief / project context</dt>
+<dd>Build a website for a creative production studio in Klerksdorp, presenting its photography, recording, visual production and media coverage services.</dd>
+<dt>Housing Hues’ role</dt>
+<dd>Website build, explicitly credited in the original portfolio description.</dd>
+<dt>Deliverables visible on the website</dt>
+<dd>A public studio website with capabilities, selected work, studio information, a working-process section and a contact / booking section. The presence of a booking section is not evidence that bookings were received.</dd>
+<dt>Client / partners</dt>
+<dd>018 Productions. No additional build partners are credited in the available project source.</dd>
+<dt>Observable result</dt>
+<dd>The original public URL returned a successful response and the 018 Productions website on <time datetime="2026-12-23">23 December 2026</time>. Its service and project sections are observable in the page. No traffic, enquiry, revenue or conversion metrics are supplied.</dd>
+<dt>Evidence</dt>
+<dd>The original Housing Hues portfolio credit, existing project logo and <a href="https://018-productions.vercel.app/" rel="noopener noreferrer" target="_blank">linked studio website (new tab)</a>. The check confirms page availability, not every interactive feature.</dd>
+</dl>
+</div>
+</article>
+<article aria-labelledby="case-masiu-title" class="work-case" id="project-masiu-pinacon-hub">
+<div class="work-case-heading"><p class="eyebrow">02 / Branding</p><span class="status">Completed artwork · logo &amp; palette</span></div>
+<h3 class="work-case-title" id="case-masiu-title">Masiu Pinacon Hub — one identity, three offers.</h3>
+<div class="split">
+<div>
+<figure class="work-case-figure">
+<img alt="Masiu Pinacon Hub shield logo featuring a mountain road, braai platter and truck, with the tagline Refresh. Refill. Relax." decoding="async" height="563" loading="lazy" src="img/masiu-pinacon-hub.webp" width="900"/>
+<figcaption>Original logo artwork. Design by Housing Hues.</figcaption>
+</figure>
+<ul aria-label="Documented Masiu Pinacon Hub brand palette" class="work-palette">
+<li><span aria-hidden="true" class="work-swatch work-swatch-navy"></span><span><strong>Navy</strong><code>#122e4b</code><small>Backgrounds, headers</small></span></li>
+<li><span aria-hidden="true" class="work-swatch work-swatch-red"></span><span><strong>Red</strong><code>#bb2a28</code><small>Highlights, buttons</small></span></li>
+<li><span aria-hidden="true" class="work-swatch work-swatch-gold"></span><span><strong>Gold</strong><code>#e5cb92</code><small>Accents, details</small></span></li>
+<li><span aria-hidden="true" class="work-swatch work-swatch-black"></span><span><strong>Black</strong><code>#141517</code><small>Text</small></span></li>
+<li><span aria-hidden="true" class="work-swatch work-swatch-white"></span><span><strong>White</strong><code>#ffffff</code><small>Space, panels</small></span></li>
+</ul>
+</div>
+<dl class="work-case-details">
+<dt>Brief / project context</dt>
+<dd>An identity for Masiu Pinacon Hub: car wash, liquor store and buy &amp; braai. The original business tagline is “Refresh. Refill. Relax.”</dd>
+<dt>Housing Hues’ role</dt>
+<dd>Logo design and brand palette design, both credited to Housing Hues in the original branding page.</dd>
+<dt>Deliverables</dt>
+<dd>A shield-style logo and a five-colour palette. The original palette assigns navy to backgrounds and headers, red to highlights and buttons, gold to accents, black to text and white to space and panels.</dd>
+<dt>Client / partners</dt>
+<dd>Masiu Pinacon Hub. No other design partners are named in the available source.</dd>
+<dt>Observable result</dt>
+<dd>The finished logo artwork and documented colour system are available to view. “Completed artwork” refers only to these evidenced deliverables; signage, launch, adoption and commercial results are not confirmed.</dd>
+<dt>Evidence</dt>
+<dd>The original logo asset and design credits on the <a href="branding.html">Housing Hues branding page</a>. No additional performance data is supplied.</dd>
+</dl>
+</div>
+</article>
+<article aria-labelledby="case-summer-title" class="work-case" id="project-summer-blow">
+<div class="work-case-heading"><p class="eyebrow">03 / Events &amp; Collaborations</p><span class="status">Archived listing</span></div>
+<h3 class="work-case-title" id="case-summer-title">Klerksdorp Summer Blow — the campaign archive.</h3>
+<p class="notice">Originally scheduled for <time datetime="2026-12-19">19 December 2026</time>. As of <time datetime="2026-12-23">23 December 2026</time>, the available evidence does not independently confirm event completion. This is an artwork and listing archive, not an event recap or a current ticket offer.</p>
+<div class="split">
+<figure class="work-case-figure">
+<img alt="Original Klerksdorp Summer Blow poster announcing the scheduled 19 December 2026 event" decoding="async" height="510" loading="lazy" src="img/summer-blow-poster.webp" width="720"/>
+<figcaption>Original event poster. Printed prices, ticket information and booking details are historical, not current offers.</figcaption>
+</figure>
+<dl class="work-case-details">
+<dt>Brief / project context</dt>
+<dd>A listed live-music event at New Axis at Thys Joint, Klerksdorp, scheduled for 19 December 2026. The original material names Bafana ba Mopresso, Melo x Turner (duo), Beekay DJ and MC Boyofcheese.</dd>
+<dt>Housing Hues’ documented role</dt>
+<dd>Featured event project in the Housing Hues portfolio, with campaign and artist artwork preserved in its event archive. The sources do not separately establish individual production, photography or artwork authorship, so those credits are not assumed.</dd>
+<dt>Available deliverables</dt>
+<dd>The original event poster, three artist posters and an event listing with date, venue, named artists and collaborator links.</dd>
+<dt>Named collaborators</dt>
+<dd><a href="https://www.instagram.com/creativeskonnect/" rel="noopener noreferrer" target="_blank">Creativeskonnect (new tab)</a>, <a href="https://www.instagram.com/fwesh_visualz/" rel="noopener noreferrer" target="_blank">Fwesh Visuals (new tab)</a> and <a href="https://www.instagram.com/thysjoint/" rel="noopener noreferrer" target="_blank">Thys Joint (new tab)</a>. The original source names them as collaborators without defining their individual responsibilities.</dd>
+<dt>Observable result</dt>
+<dd>Campaign artwork and the scheduled event details are available for reference. Attendance, performance delivery, event completion and commercial outcomes are not confirmed by the available material.</dd>
+<dt>Evidence</dt>
+<dd>Original poster assets, the <a href="summerblow.html">event archive</a> and the original <a href="https://www.instagram.com/creativeskonnect/" rel="noopener noreferrer" target="_blank">announcement profile (new tab)</a>.</dd>
+</dl>
+</div>
+<div aria-label="Original scheduled artist artwork" class="grid-3 work-artist-art">
+<figure><img alt="Original Summer Blow artist poster naming Bafana ba Mopresso" decoding="async" height="694" loading="lazy" src="img/bafana-ba-mopresso.webp" width="710"/><figcaption>Bafana ba Mopresso — original artist poster</figcaption></figure>
+<figure><img alt="Original Summer Blow artist poster naming Melo x Turner" decoding="async" height="689" loading="lazy" src="img/melo-x-turner.webp" width="696"/><figcaption>Melo x Turner — original artist poster</figcaption></figure>
+<figure><img alt="Original Summer Blow artist poster naming Beekay DJ" decoding="async" height="684" loading="lazy" src="img/beekay-dj.webp" width="699"/><figcaption>Beekay DJ — original artist poster</figcaption></figure>
+</div>
+</article>
+</section>
+<section aria-labelledby="join-title" class="cta-panel work-join" id="join">
+<p class="eyebrow">Open call / two ways in</p>
+<h2 id="join-title">Get in on it.</h2>
+<p>Housing Hues brings creative people, ideas and support into the same room. No pitch deck needed. A clear note and a way to reach you is enough to start.</p>
+<div class="grid">
+<div class="card">
+<h3>For creators</h3>
+<p>Show us what you make. Share your craft, links to your work and the kind of collaboration you have in mind.</p>
+<a class="button gold" href="request.html?service=Collaborations">Share your work</a>
+</div>
+<div class="card">
+<h3>For backers &amp; partners</h3>
+<p>Tell us what you want to be part of, what interests you and how you could support a project.</p>
+<a class="button" href="request.html?service=Collaborations">Propose a collaboration</a>
+</div>
+</div>
+<p class="help work-join-note">Both paths open our project request form with Collaborations selected. An enquiry is a conversation starter, not a confirmed partnership or talent booking. See our <a href="privacy.html">privacy information</a>.</p>
+<div class="actions">
+<a class="text-link" href="mailto:info@housinghues.co.za">Email Housing Hues</a>
+<a class="text-link" href="https://wa.me/27604561732" rel="noopener noreferrer" target="_blank">WhatsApp <span class="work-new-window">(new tab)</span></a>
+<a class="text-link" href="request.html">Start another project</a>
+</div>
+</section>
+</main>
+<footer class="site-footer" data-site-footer=""><div><p class="footer-brand">Housing Hues</p><p>Klerksdorp, South Africa<br/>Creative direction. Practical delivery.</p><p class="footer-note">© 2026 Housing Hues</p></div><nav aria-label="Explore and contact" class="footer-links"><a href="/work.html">Selected work</a><a href="/services.html">Services</a><a href="/summerblow.html">Events</a><a href="/talent.html">Talent</a><a href="/branding.html">Branding</a><a href="/collabs.html">Collaborations</a><a href="/privacy.html">Privacy</a><a href="mailto:info@housinghues.co.za">info@housinghues.co.za</a><a href="tel:+27604561732">+27 60 456 1732</a><a href="https://wa.me/27604561732" rel="noopener noreferrer" target="_blank">WhatsApp ↗</a></nav></footer>
+<script defer="" src="/_vercel/insights/script.js"></script></body>
 </html>

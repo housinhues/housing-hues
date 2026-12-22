@@ -1,0 +1,20 @@
+/* Talent-only additions to the shared Housing Hues design system. */
+.talent-page .talent-intro-note{max-width:600px;margin:20px 0 0}
+.talent-page .talent-profile{display:flex;flex-direction:column}
+.talent-page .talent-profile-heading{display:flex;align-items:flex-start;gap:18px;margin-bottom:20px}
+.talent-page .talent-profile-heading>div{min-width:0}
+.talent-page .talent-profile-heading .role{margin-bottom:8px}
+.talent-page .talent-profile-heading h3{font-size:clamp(24px,3vw,32px);margin-bottom:0;overflow-wrap:anywhere}
+.talent-page .talent-category-icon{display:flex;align-items:center;justify-content:center;flex:0 0 48px;width:48px;height:48px;border:1px solid var(--line);color:var(--accent);background:var(--paper)}
+.talent-page .talent-category-icon svg{width:26px;height:26px}
+.talent-page .talent-profile-copy{margin-bottom:12px}
+.talent-page .talent-public-links{gap:0 20px;margin:0 0 24px;align-items:flex-start;font-size:14px}
+.talent-page .talent-public-links a{display:inline-flex;align-items:center;min-height:44px;max-width:100%;overflow-wrap:anywhere}
+.talent-page .talent-profile-enquiry{margin-top:auto;padding-top:20px;border-top:1px solid var(--line)}
+.talent-page .talent-profile-enquiry .help{margin-bottom:12px}
+.talent-page .talent-profile-enquiry .button{max-width:100%}
+.talent-page .talent-brief-list{color:var(--muted);margin:0 0 20px}
+.talent-page .talent-brief-list li{margin-bottom:12px}
+.talent-page .section-head .status{margin-bottom:0}
+@media(max-width:820px){.talent-page .section-head .status{margin-top:16px}}
+@media(max-width:420px){.talent-page .talent-profile-heading{gap:14px}.talent-page .talent-category-icon{flex-basis:40px;width:40px;height:40px}.talent-page .talent-profile-heading h3{font-size:25px}}

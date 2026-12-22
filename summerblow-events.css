@@ -1,0 +1,20 @@
+.summerblow-record .split{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:32px;align-items:start}
+.summerblow-poster{border:1px solid var(--line);padding:16px;background:var(--panel)}
+.summerblow-poster a{display:block}
+.summerblow-poster img{width:100%;height:auto}
+.summerblow-facts{margin:24px 0}
+.summerblow-facts>div{border-top:1px solid var(--line)}
+.summerblow-facts dt{margin-top:14px}
+.summerblow-facts dd{margin-bottom:14px}
+.summerblow-section-copy{max-width:760px;color:var(--muted);margin-bottom:28px}
+.summerblow-artists .card{padding:16px}
+.summerblow-artists img{height:auto;object-fit:contain;margin-bottom:0}
+.summerblow-artists figcaption{margin-top:16px;font-size:16px;color:var(--ink)}
+.summerblow-artists figcaption span{display:block;font-size:13px;color:var(--muted)}
+.summerblow-artwork-note{margin:20px 0 0}
+.summerblow-partners{list-style:none;padding:0;margin:24px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.summerblow-partners li{margin:0;border-top:1px solid var(--line)}
+.summerblow-partners a{display:block;padding:16px 0;min-height:48px;font-weight:700;overflow-wrap:anywhere}
+.summerblow-partners .help{display:block;margin-top:4px}
+.summerblow-future{margin-top:40px}
+@media(max-width:820px){.summerblow-record .split,.summerblow-partners{grid-template-columns:1fr;gap:20px}.summerblow-poster{padding:12px}.summerblow-future{margin-top:24px}}

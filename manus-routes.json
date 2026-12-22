@@ -1,0 +1,56 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Housing Hues \u2014 Creative & Operational Agency"
+    },
+    {
+      "path": "/about.html",
+      "title": "About the agency \u00b7 Housing Hues"
+    },
+    {
+      "path": "/services.html",
+      "title": "Creative & operational services \u00b7 Housing Hues"
+    },
+    {
+      "path": "/work.html",
+      "title": "Selected work & project evidence \u00b7 Housing Hues"
+    },
+    {
+      "path": "/branding.html",
+      "title": "Branding & visual identity \u00b7 Housing Hues"
+    },
+    {
+      "path": "/collabs.html",
+      "title": "Collaborations & partners \u00b7 Housing Hues"
+    },
+    {
+      "path": "/talent.html",
+      "title": "Talent & booking enquiries \u00b7 Housing Hues"
+    },
+    {
+      "path": "/summerblow.html",
+      "title": "Summer Blow 2026 & event production \u00b7 Housing Hues"
+    },
+    {
+      "path": "/request.html",
+      "title": "Start a project \u00b7 Housing Hues"
+    },
+    {
+      "path": "/privacy.html",
+      "title": "Privacy & enquiry information \u00b7 Housing Hues"
+    },
+    {
+      "path": "/project-018-productions.html",
+      "title": "018 Productions \u00b7 Housing Hues"
+    },
+    {
+      "path": "/project-masiu-pinacon-hub.html",
+      "title": "Masiu Pinacon Hub \u00b7 Housing Hues"
+    },
+    {
+      "path": "/project-summer-blow.html",
+      "title": "Klerksdorp Summer Blow \u00b7 Housing Hues"
+    }
+  ]
+}
