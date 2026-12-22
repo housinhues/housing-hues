@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "housing-hues\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.housinghues.co.za/:path*",
+      "permanent": true
+    }
+  ]
+}
