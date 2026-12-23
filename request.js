@@ -161,7 +161,7 @@
     if (payload.links) lines.push('', 'Supporting links:', ...payload.links);
     const message = lines.join('\n');
     const subject = reference ? `Housing Hues enquiry ${reference}` : `Housing Hues enquiry — ${payload.service}`;
-    emailLink.href = `mailto:housinghues@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
+    emailLink.href = `mailto:info@housinghues.co.za?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(message)}`;
     whatsappLink.href = `https://wa.me/27604561732?text=${encodeURIComponent(message)}`;
     document.getElementById('request-fallback-help').textContent = 'These links include your enquiry details in a draft. Opening your email app or WhatsApp shares the draft with that app; you choose whether to send it. Nothing is sent automatically.';
   }
@@ -291,7 +291,7 @@
     successPanel.hidden = true;
     form.hidden = false;
     submitButton.textContent = 'Send enquiry';
-    emailLink.href = 'mailto:housinghues@gmail.com';
+    emailLink.href = 'mailto:info@housinghues.co.za';
     whatsappLink.href = 'https://wa.me/27604561732';
     document.getElementById('request-fallback-help').textContent = 'These links open your own email app or WhatsApp. You choose whether to send a message; opening a link does not send it.';
     preselectFromQuery();
