@@ -18,6 +18,6 @@ Email notifications are implemented through an optional Resend adapter, but **au
 
 ## Content and operations
 
-The Work archive and three dedicated case-study routes retain real project links and clear attribution. Summer Blow is a past-date listing for 19 December 2026, not an unverified event recap. Talent availability is confirmed by enquiry. Operational support includes proposals, stakeholder documentation, agreement administration, research-supported campaign planning and coordination, without claiming legal advice.
+The Work archive and three dedicated case-study routes retain real project links and clear attribution. Summer Blow is listed as Klerksdorp Summer Blow, 19 December 2026, New Axis at Thys Joint. Talent availability is confirmed by enquiry. Operational support includes proposals, stakeholder documentation, agreement administration, research-supported campaign planning and coordination. Agreement administration is not legal advice.
 
 Existing Vercel Web Analytics is retained. API logs record only enquiry references and error categories; contact details and messages are not intentionally logged. In-memory rate limiting is best effort per serverless instance. The public build excludes credentials, backend code, tests, caches and rejected visual concepts. The apex domain redirects to the verified www domain; both use HTTPS.

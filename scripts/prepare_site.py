@@ -6,14 +6,14 @@ import json, shutil, html
 ROOT=Path(__file__).resolve().parents[1]
 ORIGIN='https://www.housinghues.co.za'
 PAGES={
-'index.html':('Housing Hues — Creative & Operational Agency','Creative direction and practical delivery for brands, campaigns, events, digital projects and talent. Based in Klerksdorp, South Africa.'),
-'about.html':('About the agency · Housing Hues','Creative direction and operational delivery under one roof. Meet Housing Hues and learn how we turn briefs into coordinated projects.'),
-'services.html':('Creative & operational services · Housing Hues','Explore digital, social media, talent, photography, events, branding and collaborations, with proposal, documentation and coordination support.'),
-'work.html':('Selected work & project evidence · Housing Hues','Explore Housing Hues project evidence, digital work, collaborations, talent and event listings with clear roles and credited partners.'),
+'index.html':('Housing Hues — Creative and operational agency','Creative and operations under one roof. Housing Hues is a creative and operational agency in Klerksdorp, South Africa.'),
+'about.html':('About the agency · Housing Hues','Housing Hues is a creative and operational agency in Klerksdorp. Creative direction and operational delivery under one roof.'),
+'services.html':('Create, build and run · Housing Hues','Create, build and run with Housing Hues: branding, photography, social media, websites and software, events, talent and operational support.'),
+'work.html':('Selected work · Housing Hues','Selected Housing Hues work: websites, identities, campaigns, events and collaborations, with the role and the people involved.'),
 'branding.html':('Branding & visual identity · Housing Hues','Explore Housing Hues visual identity, brand direction and campaign creative. See the agency’s role and discuss your next branding project.'),
 'collabs.html':('Collaborations & partners · Housing Hues','Explore credited collaborations and partner work with Housing Hues. Propose a creative partnership or a collaborative campaign.'),
 'talent.html':('Talent & booking enquiries · Housing Hues','Discover the existing Housing Hues talent roster and enquire about a booking for a shoot, event or campaign. Availability is confirmed individually.'),
-'summerblow.html':('Summer Blow 2026 & event production · Housing Hues','Explore the Klerksdorp Summer Blow 2026 event listing, poster and artist credits, or enquire about event production with Housing Hues.'),
+'summerblow.html':('Klerksdorp Summer Blow · Housing Hues','Klerksdorp Summer Blow, 19 December 2026, New Axis at Thys Joint. Event listing, poster and artist credits, plus event production enquiries.'),
 'request.html':('Start a project · Housing Hues','Tell Housing Hues what you need. Send a service-specific enquiry for creative work, talent, events, proposals or operational project support.'),
 'privacy.html':('Privacy & enquiry information · Housing Hues','How Housing Hues handles your project enquiry, contact details, supporting links and website analytics, and how to ask about your information.')
 }
@@ -33,7 +33,7 @@ for file in sorted(ROOT.glob('*.html')):
     if file.name in ['index (1).html','motion.html']:continue
     soup=BeautifulSoup(file.read_text(), 'html.parser')
     if not soup.head or not soup.body:continue
-    title,description=PAGES.get(file.name,(soup.title.get_text() if soup.title else 'Project · Housing Hues','Project evidence, roles and deliverables from Housing Hues, a creative and operational agency.'))
+    title,description=PAGES.get(file.name,(soup.title.get_text() if soup.title else 'Project · Housing Hues','Housing Hues is a creative and operational agency in Klerksdorp, South Africa.'))
     if soup.title:soup.title.string=title
     else:t=soup.new_tag('title');t.string=title;soup.head.append(t)
     for tag in list(soup.head.select('meta[name="description"],meta[property^="og:"],meta[name^="twitter:"],link[rel="canonical"],link[rel="icon"]')):tag.decompose()
