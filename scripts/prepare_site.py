@@ -85,4 +85,6 @@ for p in ROOT.iterdir():
         if p.name.startswith('index-home-concept-') or p.name in ['index-home-marble-muse.png','hh-homepage-statue-mockup.webp','housing-hues-hero-background.jpg']:continue
         shutil.copy2(p,out/p.name)
 if (ROOT/'img').exists():shutil.copytree(ROOT/'img',out/'img',dirs_exist_ok=True)
+for required in ('index-home-marble-muse-closeup.webp','index-home-gallery.webp'):
+    if not (out/required).exists():raise SystemExit('Missing public asset: '+required)
 print('Prepared',len(routes),'public routes with shared navigation and metadata.')
