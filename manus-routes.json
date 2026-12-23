@@ -2,7 +2,7 @@
   "routes": [
     {
       "path": "/",
-      "title": "Housing Hues \u2014 Creative & Operational Agency"
+      "title": "Housing Hues \u2014 Creative and operational agency"
     },
     {
       "path": "/about.html",
@@ -10,11 +10,11 @@
     },
     {
       "path": "/services.html",
-      "title": "Creative & operational services \u00b7 Housing Hues"
+      "title": "Create, build and run \u00b7 Housing Hues"
     },
     {
       "path": "/work.html",
-      "title": "Selected work & project evidence \u00b7 Housing Hues"
+      "title": "Selected work \u00b7 Housing Hues"
     },
     {
       "path": "/branding.html",
@@ -30,7 +30,7 @@
     },
     {
       "path": "/summerblow.html",
-      "title": "Summer Blow 2026 & event production \u00b7 Housing Hues"
+      "title": "Klerksdorp Summer Blow \u00b7 Housing Hues"
     },
     {
       "path": "/request.html",
@@ -45,12 +45,12 @@
       "title": "018 Productions \u00b7 Housing Hues"
     },
     {
-      "path": "/project-masiu-pinacon-hub.html",
-      "title": "Masiu Pinacon Hub \u00b7 Housing Hues"
-    },
-    {
       "path": "/project-summer-blow.html",
       "title": "Klerksdorp Summer Blow \u00b7 Housing Hues"
+    },
+    {
+      "path": "/project-masiu-pinacon-hub.html",
+      "title": "Masiu Pinacon Hub \u00b7 Housing Hues"
     }
   ]
 }
