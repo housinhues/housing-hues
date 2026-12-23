@@ -7,6 +7,8 @@
 .services-page .services-index a{display:inline-flex;align-items:center;min-height:44px;padding:9px 18px;border:1px solid var(--line);border-radius:999px;font-size:14px;text-decoration:none}
 .services-page .services-index a:hover{border-color:var(--accent);background:var(--panel)}
 .services-page .services-scope{max-width:690px;margin-bottom:28px}
+.services-page .service-group-kicker{margin:0 0 10px}
+.services-page .service-group-head{padding-top:4px;padding-bottom:16px;margin-bottom:24px}
 .services-page .services-card{display:flex;flex-direction:column;scroll-margin-top:24px}
 .services-page .services-card>h3{font-size:14px;letter-spacing:0;line-height:1.5;margin:8px 0 6px}
 .services-page .services-card>ul{margin:0 0 20px;color:var(--muted);font-size:15px}
