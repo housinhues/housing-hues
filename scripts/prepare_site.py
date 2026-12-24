@@ -8,7 +8,7 @@ ORIGIN='https://www.housinghues.co.za'
 PAGES={
 'index.html':('Housing Hues — Creative and operational agency','Creative and operations under one roof. Housing Hues is a creative and operational agency in Klerksdorp, South Africa.'),
 'about.html':('About the agency · Housing Hues','Housing Hues is a creative and operational agency in Klerksdorp. Creative direction and operational delivery under one roof.'),
-'services.html':('Services · Create, build and run · Housing Hues','Create, build and run with Housing Hues: branding, photography, social media, websites and software, events, talent and operational support.'),
+'services.html':('Services · Create, build and run · Housing Hues','Create, build and run with Housing Hues: branding, photography, production, social media, websites, SEO and software, events, talent and operational support.'),
 'work.html':('Selected work · Housing Hues','Selected Housing Hues work: websites, identities, campaigns, events and collaborations, with the role and the people involved.'),
 'branding.html':('Branding & visual identity · Housing Hues','Explore Housing Hues visual identity, brand direction and campaign creative. See the agency’s role and discuss your next branding project.'),
 'collabs.html':('Collaborations & partners · Housing Hues','Explore credited collaborations and partner work with Housing Hues. Propose a creative partnership or a collaborative campaign.'),
