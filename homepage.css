@@ -34,3 +34,6 @@
 @media(max-width:420px){.hero .visual{min-height:440px}.hero .actions .button{flex:1 1 140px;font-size:13px}.hero .content{padding-left:20px;padding-right:20px}.hero .front-word{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.hero .visual:hover .cube-layer{transform:rotate(-2deg)}}
 .image-story .story-image{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:1240/1512;object-fit:contain;object-position:center;align-self:center}
+/* Keep the hero artwork framed to one screen, however tall the content column is */
+@media(min-width:821px){.hero .visual{align-self:start;position:sticky;top:0;height:calc(100svh - 88px);min-height:600px}}
+@media(max-width:820px){.hero .visual{order:-1;height:68svh;min-height:440px;border-top:0;border-bottom:1px solid var(--line)}}
